@@ -1,10 +1,10 @@
 @font-face{font-family:Departure;src:url(../fonts/DepartureMono-Regular.otf);font-display:swap}
 @font-face{font-family:Pixel;src:url(../fonts/PressStart2P-Regular.ttf);font-display:swap}
 @font-face{font-family:Fusion;src:url(../fonts/FusionPixel-12px-zh.woff2);font-display:swap}
-:root{--k:#1e1e1e;--r:#f83800;--p:#f0d0b0;--line:2px solid var(--k);--px:Pixel,Fusion,"Microsoft YaHei",monospace;--mono:Departure,Fusion,"Microsoft YaHei",monospace;scroll-padding-top:72px}
+:root{--k:#111f39;--r:#2554c7;--p:#d8e9ff;--line:2px solid var(--k);--px:Pixel,Fusion,"Microsoft YaHei",monospace;--mono:Departure,Fusion,"Microsoft YaHei",monospace;scroll-padding-top:72px}
 *{box-sizing:border-box}body,h1,h2,h3,p,pre,figure,ul{margin:0}
-body{font:17px/1.5 var(--mono);color:var(--k);background:#fefefe radial-gradient(circle,#ddd 1px,transparent 1.45px) 2px 2px/12px 12px}
-a{color:inherit;text-underline-offset:3px}a:hover,.example:hover{color:var(--r)}
+body{font:17px/1.5 var(--mono);color:var(--k);background:#fafdff radial-gradient(circle,#d1deef 1px,transparent 1.45px) 2px 2px/12px 12px}
+a{color:inherit;text-underline-offset:3px}a:hover,.example:hover{color:var(--r)}nav a:hover{color:#96bcfb}
 .wrap{max-width:1240px;margin:auto;padding-inline:32px}
 button,select{font:inherit;cursor:pointer;color:inherit;border:var(--line);border-radius:0;background:white}
 :focus-visible{outline:3px solid #086fd6;outline-offset:2px}
@@ -12,7 +12,7 @@ nav{background:var(--k);border-bottom:3px solid var(--r);position:fixed;inset:0 
 nav .wrap,nav .wrap>*,.actions,footer{display:flex;align-items:center;gap:18px}
 nav .wrap{height:45px;justify-content:space-between;font-size:15px}
 nav a{text-decoration:none;white-space:nowrap}
-nav .wrap .brand{font:14px var(--px);gap:10px;text-shadow:2px 2px var(--r)}
+nav .wrap .brand{font:14px var(--px);gap:10px;text-shadow:2px 2px #518de6}
 .brand img{width:32px;filter:drop-shadow(1px 1px white) drop-shadow(-1px -1px white)}
 .solid{background:var(--r);padding:1px 8px;box-shadow:2px 2px white}
 .solid:hover{background:white;color:var(--k)}
@@ -20,7 +20,7 @@ nav .wrap .brand{font:14px var(--px);gap:10px;text-shadow:2px 2px var(--r)}
 .banner{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:44px;padding:96px 0 30px}
 .logo{width:224px;image-rendering:pixelated}
 h1,h2,h3{font-family:var(--px);font-weight:400}
-h1{font-size:clamp(40px,7.4vw,104px);line-height:1.05;text-shadow:.08em .08em var(--r)}
+h1{font-size:clamp(40px,7.4vw,104px);line-height:1.05;text-shadow:.08em .08em #518de6}
 .sub{font-size:clamp(19px,2.4vw,32px);line-height:1.3;margin:22px 0 12px}
 .cursor{display:inline-block;height:.93em;width:.5em;vertical-align:-.1em;background:var(--r);margin-left:.3em}
 @media(prefers-reduced-motion:no-preference){.cursor{animation:blink 1.1s steps(2,jump-none) infinite}@keyframes blink{50%{opacity:0}}}
@@ -42,8 +42,8 @@ ul{list-style:none;padding:0}
 li{position:relative;padding-left:20px}
 li:before{content:'';position:absolute;background:var(--r);width:9px;height:9px;left:0;top:8px}
 li+li{margin-top:10px}
-.desk{display:grid;grid-template-columns:10% 54% 30%;gap:3%;padding:62px 3% 98px 1%;position:relative;isolation:isolate;align-items:start;overflow:hidden;background:radial-gradient(#d99a7c 1px,transparent 1.2px) 0 0 / 10px 10px,#f0d0b0}
-.desk:before,.desk:after{content:'';position:absolute;z-index:-1;bottom:0;left:0;width:100%;height:210px;background:#fa906d;clip-path:polygon(0 22%,8% 22%,8% 38%,15% 38%,15% 48%,25% 48%,25% 58%,36% 58%,36% 66%,65% 66%,65% 50%,76% 50%,76% 39%,82% 39%,82% 21%,90% 21%,90% 9%,100% 9%,100% 100%,0 100%)}
+.desk{display:grid;grid-template-columns:10% 54% 30%;gap:3%;padding:62px 3% 98px 1%;position:relative;isolation:isolate;align-items:start;overflow:hidden;background:radial-gradient(#accbf7 1px,transparent 1.2px) 0 0 / 10px 10px,#d8e9ff}
+.desk:before,.desk:after{content:'';position:absolute;z-index:-1;bottom:0;left:0;width:100%;height:210px;background:#96bcfb;clip-path:polygon(0 22%,8% 22%,8% 38%,15% 38%,15% 48%,25% 48%,25% 58%,36% 58%,36% 66%,65% 66%,65% 50%,76% 50%,76% 39%,82% 39%,82% 21%,90% 21%,90% 9%,100% 9%,100% 100%,0 100%)}
 .desk:after{background:var(--r);transform:scaleX(-1) translateY(76px)}
 .tag,.status{position:absolute;background:var(--k);color:white;left:0;top:0;padding:4px 12px}
 .status{bottom:0;right:0;top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:15px}
@@ -62,20 +62,20 @@ select{display:block;width:100%;color:var(--k);padding:5px 3px;font-size:16px}
 #record>div:first-child{background:var(--k);color:white;padding:6px 9px}
 #record strong{text-align:right;font-weight:normal}
 #record .pass{color:#00734d}#record .fail{color:#c02900}
-#record>div:first-child strong{color:#ffc29b}
+#record>div:first-child strong{color:#d4edff}
 .records .actions{font-size:15px}.records .actions a{margin-left:auto}
 .block{margin-top:86px}
-h2{font-size:clamp(21px,3.15vw,38px);line-height:1.38;letter-spacing:-.05em;text-shadow:.08em .08em #ff9b7c;margin-bottom:30px}
+h2{font-size:clamp(21px,3.15vw,38px);line-height:1.38;letter-spacing:-.05em;text-shadow:.08em .08em #96bcfb;margin-bottom:30px}
 h2:before{content:'>';color:var(--r);text-shadow:none;margin-right:.48em}
 .cols{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding-block:20px;border-block:var(--line);margin-bottom:22px;background:#fff}
 #cases .inner>a{display:inline-block;margin-top:12px}
 .block>.win,.block>.actions{margin:22px 0}
 .tablebox .inner{padding:0}.scroll{overflow:auto}
 table{font-size:14px;width:100%;border-spacing:0;text-align:center;line-height:1.35}
-th,td{font-weight:normal;background:#fff;border-bottom:1px solid #ddd;border-right:1px solid #ddd;padding:10px 6px}
-th{background:#ffede1;border-bottom:var(--line)}td:first-child{text-align:left;min-width:168px;max-width:208px}
+th,td{font-weight:normal;background:#fff;border-bottom:1px solid #d1deef;border-right:1px solid #d1deef;padding:10px 6px}
+th{background:#d4edff;border-bottom:var(--line)}td:first-child{text-align:left;min-width:168px;max-width:208px}
 tr.group-start td{border-top:var(--line)}
-tr:hover td{background:#fff3da}
+tr:hover td{background:#d8e9ff}
 .note{font-size:15px;margin-block:15px 34px}
 .tabs{display:flex;gap:4px;flex-wrap:wrap}
 .tabs a.active,header button:hover,.tabs a:hover{background:var(--k);color:white}
