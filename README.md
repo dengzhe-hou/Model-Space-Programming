@@ -14,13 +14,6 @@
 </p>
 
 <p align="center">
-  Dengzhe Hou<sup>1,2</sup>&nbsp;&nbsp;
-  Kazunori D Yamada<sup>1,2</sup>
-  <br>
-  <sup>1</sup>Graduate School of Information Sciences, Tohoku University&nbsp;&nbsp;&nbsp;<sup>2</sup>Unprecedented-scale Data Analytics Center, Tohoku University
-</p>
-
-<p align="center">
   📄 Paper (coming soon) ·
   <a href="https://dengzhe-hou.github.io/Model-Space-Programming/">🌐 Project Page</a> ·
   <a href="https://huggingface.co/datasets/dengzhe-hou/Model-Space-Programming">🤗 MSP-Bench</a> ·
@@ -155,11 +148,9 @@ Outputs are written to `figures/out` as PDF, SVG and PNG. Figures 1 and 2 are di
 ## 📖 Citation
 
 ```bibtex
-@article{hou2026msp,
+@misc{msp2026,
   title   = {MSP: From Weight-Space Programming to Model-Space Programming
              for Zero-Gradient Repair of Foundation Models},
-  author  = {Hou, Dengzhe and Yamada, Kazunori D},
-  journal = {arXiv preprint},
   year    = {2026}
 }
 ```
@@ -170,4 +161,4 @@ The code in this repository is released under the [MIT License](LICENSE). The MS
 
 ## 📮 Contact
 
-For questions, please open a [GitHub issue](https://github.com/dengzhe-hou/Model-Space-Programming/issues) or contact Dengzhe Hou at dengzhe.hou.a5@tohoku.ac.jp.
+For questions, please open a [GitHub issue](https://github.com/dengzhe-hou/Model-Space-Programming/issues).

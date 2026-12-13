@@ -2,8 +2,6 @@
 
 > Model-Space Programming is a zero-gradient repair paradigm for pretrained foundation models. A single patch may edit the model's weights, its architecture, or both, or abstain when the input lacks the evidence needed to answer. MSP-Bench tests such patches on 23 locked tasks under one two-stage cold check.
 
-Authors are Dengzhe Hou and Kazunori D Yamada (Tohoku University).
-
 ## Links
 
 - [Project page](https://dengzhe-hou.github.io/Model-Space-Programming/)
