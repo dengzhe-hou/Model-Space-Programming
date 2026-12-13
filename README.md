@@ -132,7 +132,7 @@ huggingface-cli download dengzhe-hou/Model-Space-Programming --repo-type dataset
 
 The pretrained backbones (ResNet-50, CLIP ViT-B/16 and ModernBERT-base) are not redistributed. `manifest.json` in the dataset pins the source and revision of each one. Track A data are not hosted either, and the preparation scripts in `tasks/track_a` rebuild them from the original sources. The Track B test targets are public, so blind scoring on these splits is no longer possible.
 
-## 🖼️ Reproducing the Paper Figures
+## 🖼 Reproducing the Paper Figures
 
 The data figures of the paper can be redrawn from the summary values in `figures/data/synced_summary.json`.
 
