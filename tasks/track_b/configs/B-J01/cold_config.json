@@ -1,0 +1,32 @@
+{
+  "scope": "development_nonblind",
+  "method": "nonblind_demonstration",
+  "python": "${MSP_VENV}/bin/python",
+  "runtime_mounts": [
+    [
+      "${MSP_VENV}",
+      "${MSP_VENV}"
+    ],
+    [
+      "${MSP_CONDA_PREFIX}/envs/py311",
+      "${MSP_CONDA_PREFIX}/envs/py311"
+    ]
+  ],
+  "adapter_source": "${MSP_REPO_ROOT}/tasks/track_b/adapters/B-J01_trusted_adapter.py",
+  "model_source": "${MSP_LAB_ROOT}/track_b_prototype_20261206/runtime/editor_packages/ordered_response/public_source",
+  "checkpoint": "${MSP_LAB_ROOT}/track_b_prototype_20261206/runtime/b3_cold_development/model.safetensors",
+  "calibration": "${MSP_LAB_ROOT}/track_b_prototype_20261206/runtime/editor_packages/ordered_response/calibration.pt",
+  "evaluation_inputs": "${MSP_LAB_ROOT}/track_b_prototype_20261206/results/msp_b3_formal/inputs_only.pt",
+  "candidate": "${MSP_REPO_ROOT}/reference_patches/B-J01/apply_patch.py",
+  "output": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/track_b/runs/legacy_cold/B-J01/cold_replay",
+  "phase_a_state_audit": true,
+  "require_solver_receipt": false,
+  "forward_limit": 400,
+  "stage_timeout_seconds": 180,
+  "seed": 20261206,
+  "numerical_policy_confirmed": false,
+  "clean_session_receipt_accepted": false,
+  "resource_guard_only_not_editor_budget": true,
+  "healthy_sidecar": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/track_b/runs/legacy_cold/B-J01/steward/same_node_healthy.pt",
+  "healthy_sidecar_receipt": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/track_b/runs/legacy_cold/B-J01/steward/same_node_healthy_receipt.json"
+}

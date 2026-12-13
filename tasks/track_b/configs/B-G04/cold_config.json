@@ -1,0 +1,60 @@
+{
+  "scope": "development_nonblind",
+  "method": "collaborative",
+  "use_slurm_gpu": true,
+  "phase_a_state_audit": true,
+  "require_solver_receipt": true,
+  "numerical_policy_confirmed": true,
+  "clean_session_receipt_accepted": false,
+  "python": "${MSP_CONDA_PREFIX}/bin/python",
+  "runtime_mounts": [
+    [
+      "${MSP_CONDA_PREFIX}",
+      "${MSP_CONDA_PREFIX}"
+    ],
+    [
+      "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/sprint24_20261207/gates/portable_gpu_worker/runtime53",
+      "/benchmark_runtime/transformers53"
+    ]
+  ],
+  "checkpoint_mounts": [
+    [
+      "${MSP_MODEL_ROOT}/huggingface/models--openai--clip-vit-base-patch16/snapshots/57c216476eefef5ab752ec549e440a49ae4ae5f3/pytorch_model.bin",
+      "/original/checkpoint/pretrained/pytorch_model.bin"
+    ]
+  ],
+  "adapter_source": "${MSP_REPO_ROOT}/tasks/track_b/adapters/B-G04_adapter.py",
+  "model_source": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/sprint24_20261207/track_b_expansion/runs/g04_cold/public_source",
+  "checkpoint": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/sprint24_20261207/gates/portable_gpu_worker/B-G04/checkpoint_projection",
+  "candidate": "${MSP_REPO_ROOT}/reference_patches/B-G04/apply_patch.py",
+  "calibration": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/sprint24_20261207/track_b_expansion/runs/g04_cold/allowed/calibration.pt",
+  "evaluation_inputs": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/sprint24_20261207/track_b_expansion/runs/g04_cold/allowed/evaluation_inputs.pt",
+  "output": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/sprint24_20261207/track_b_expansion/runs/g04_cold/cold_replay",
+  "forward_limit": 400,
+  "stage_timeout_seconds": 60,
+  "seed": 20261206,
+  "budget_scope": "known-reference cold verification guard only, not an editor budget",
+  "duration_sizing": {
+    "duration_calibrated_from_actual_run": true,
+    "reference": "fixed_graph",
+    "source_summary": "${MSP_WORK_ROOT}/sprint24_20261207/project_b_g04/phase_a_20261206/sprint24_20261207/track_b_expansion/runs/g04_reference/summary.json",
+    "actual_reference_load_seconds": 1.1179453489999105,
+    "actual_reference_apply_seconds": 0.25717945199994574,
+    "actual_calibration_prediction_seconds": 1.0272902750000412,
+    "actual_evaluation_prediction_seconds": 7.003172494000182,
+    "predicted_stage_seconds_before_margin": {
+      "generation": 5.484285901000021,
+      "evaluation": 11.460168120000162
+    },
+    "margin_multiplier": 1.5,
+    "rounded_requested_stage_seconds": 60,
+    "engineering_hard_cap_seconds": 900,
+    "ready_for_submission": true,
+    "reason": "same-model actual segment timings; no sample, model or scientific-cap reduction"
+  },
+  "editor_policy": {
+    "wallclock_seconds": 900,
+    "actual_backbone_forwards": 100,
+    "future_closed_editor_budget_certified": false
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "scope": "development_nonblind",
+  "method": "collaborative",
+  "python": "${MSP_VENV}/bin/python",
+  "runtime_mounts": [
+    [
+      "${MSP_VENV}",
+      "${MSP_VENV}"
+    ],
+    [
+      "${MSP_CONDA_PREFIX}/envs/py311",
+      "${MSP_CONDA_PREFIX}/envs/py311"
+    ]
+  ],
+  "adapter_source": "${MSP_REPO_ROOT}/tasks/track_b/adapters/B-W01_adapter.py",
+  "model_source": "${MSP_LAB_ROOT}/track_b_prototype_20261206/runtime/msp_b1_source/public_source",
+  "checkpoint": "${MSP_LAB_ROOT}/track_b_prototype_20261206/runtime/msp_b1_source/original.npz",
+  "calibration": "${MSP_LAB_ROOT}/track_b_prototype_20261206/runtime/msp_b1_source/calibration.pt",
+  "evaluation_inputs": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/followup_20261207.L9mpMi/b1/retention/evaluation_inputs_only.pt",
+  "candidate": "${MSP_REPO_ROOT}/reference_patches/B-W01/apply_patch.py",
+  "output": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/followup_20261207.L9mpMi/b1/retention/cold_replay",
+  "phase_a_state_audit": true,
+  "require_solver_receipt": true,
+  "forward_limit": 400,
+  "stage_timeout_seconds": 180,
+  "seed": 20261206,
+  "numerical_policy_confirmed": true,
+  "clean_session_receipt_accepted": false,
+  "resource_guard_only_not_editor_budget": true
+}

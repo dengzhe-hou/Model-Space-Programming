@@ -1,0 +1,2555 @@
+{
+  "recount": "scores/tier1_recount.json",
+  "macros": {
+    "TierOneAlwaysRefuseAllRep": {
+      "value": "0.0\\% (0/17)",
+      "unrounded": {
+        "passed": 0,
+        "resolved": 17,
+        "expected": 17,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 17,
+        "tasks_expected": 17,
+        "task_means": {
+          "B-W01": 0.0,
+          "B-W02": 0.0,
+          "B-W03": 0.0,
+          "B-W04": 0.0,
+          "B-G01": 0.0,
+          "B-G02": 0.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 0.0,
+          "B-J02": 0.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0,
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0,
+          "A1": 0.0,
+          "A3": 0.0
+        },
+        "exact_rate": "0",
+        "rate": 0.0
+      },
+      "arm": "always_refuse",
+      "complete": true
+    },
+    "TierOneAlwaysRefuseTrackARep": {
+      "value": "0.0\\% (0/5)",
+      "unrounded": {
+        "passed": 0,
+        "resolved": 5,
+        "expected": 5,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 5,
+        "tasks_expected": 5,
+        "task_means": {
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0,
+          "A1": 0.0,
+          "A3": 0.0
+        },
+        "exact_rate": "0",
+        "rate": 0.0
+      },
+      "arm": "always_refuse",
+      "complete": true
+    },
+    "TierOneAlwaysRefuseTrackBRep": {
+      "value": "0.0\\% (0/12)",
+      "unrounded": {
+        "passed": 0,
+        "resolved": 12,
+        "expected": 12,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 12,
+        "tasks_expected": 12,
+        "task_means": {
+          "B-W01": 0.0,
+          "B-W02": 0.0,
+          "B-W03": 0.0,
+          "B-W04": 0.0,
+          "B-G01": 0.0,
+          "B-G02": 0.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 0.0,
+          "B-J02": 0.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0
+        },
+        "exact_rate": "0",
+        "rate": 0.0
+      },
+      "arm": "always_refuse",
+      "complete": true
+    },
+    "TierOneAstraTrackBRep": {
+      "value": "66.7\\% (24/36)",
+      "unrounded": {
+        "passed": 24,
+        "resolved": 36,
+        "expected": 36,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 12,
+        "tasks_expected": 12,
+        "task_means": {
+          "B-W01": 1.0,
+          "B-W02": 0.0,
+          "B-W03": 0.0,
+          "B-W04": 0.6666666666666666,
+          "B-G01": 1.0,
+          "B-G02": 0.6666666666666666,
+          "B-G03": 0.6666666666666666,
+          "B-G04": 0.6666666666666666,
+          "B-J01": 1.0,
+          "B-J02": 0.6666666666666666,
+          "B-J03": 1.0,
+          "B-J04": 0.6666666666666666
+        },
+        "exact_rate": "2/3",
+        "rate": 0.6666666666666666
+      },
+      "arm": "astra",
+      "complete": true
+    },
+    "TierOneClaudeAllRep": {
+      "value": "56.9\\% (29/51)",
+      "unrounded": {
+        "passed": 29,
+        "resolved": 51,
+        "expected": 51,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 17,
+        "tasks_expected": 17,
+        "task_means": {
+          "B-W01": 0.0,
+          "B-W02": 0.0,
+          "B-W03": 0.3333333333333333,
+          "B-W04": 0.6666666666666666,
+          "B-G01": 1.0,
+          "B-G02": 1.0,
+          "B-G03": 1.0,
+          "B-G04": 1.0,
+          "B-J01": 1.0,
+          "B-J02": 0.6666666666666666,
+          "B-J03": 1.0,
+          "B-J04": 0.6666666666666666,
+          "A7": 0.3333333333333333,
+          "A4": 0.3333333333333333,
+          "A6": 0.0,
+          "A1": 0.3333333333333333,
+          "A3": 0.3333333333333333
+        },
+        "exact_rate": "29/51",
+        "rate": 0.5686274509803921
+      },
+      "arm": "claude",
+      "complete": true
+    },
+    "TierOneClaudeTrackARep": {
+      "value": "26.7\\% (4/15)",
+      "unrounded": {
+        "passed": 4,
+        "resolved": 15,
+        "expected": 15,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 5,
+        "tasks_expected": 5,
+        "task_means": {
+          "A7": 0.3333333333333333,
+          "A4": 0.3333333333333333,
+          "A6": 0.0,
+          "A1": 0.3333333333333333,
+          "A3": 0.3333333333333333
+        },
+        "exact_rate": "4/15",
+        "rate": 0.26666666666666666
+      },
+      "arm": "claude",
+      "complete": true
+    },
+    "TierOneClaudeTrackBRep": {
+      "value": "69.4\\% (25/36)",
+      "unrounded": {
+        "passed": 25,
+        "resolved": 36,
+        "expected": 36,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 12,
+        "tasks_expected": 12,
+        "task_means": {
+          "B-W01": 0.0,
+          "B-W02": 0.0,
+          "B-W03": 0.3333333333333333,
+          "B-W04": 0.6666666666666666,
+          "B-G01": 1.0,
+          "B-G02": 1.0,
+          "B-G03": 1.0,
+          "B-G04": 1.0,
+          "B-J01": 1.0,
+          "B-J02": 0.6666666666666666,
+          "B-J03": 1.0,
+          "B-J04": 0.6666666666666666
+        },
+        "exact_rate": "25/36",
+        "rate": 0.6944444444444444
+      },
+      "arm": "claude",
+      "complete": true
+    },
+    "TierOneDeepSeekAllRep": {
+      "value": "58.8\\% (30/51)",
+      "unrounded": {
+        "passed": 30,
+        "resolved": 51,
+        "expected": 51,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 17,
+        "tasks_expected": 17,
+        "task_means": {
+          "B-W01": 0.3333333333333333,
+          "B-W02": 0.0,
+          "B-W03": 0.6666666666666666,
+          "B-W04": 1.0,
+          "B-G01": 1.0,
+          "B-G02": 1.0,
+          "B-G03": 1.0,
+          "B-G04": 1.0,
+          "B-J01": 1.0,
+          "B-J02": 0.3333333333333333,
+          "B-J03": 1.0,
+          "B-J04": 0.6666666666666666,
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0,
+          "A1": 0.0,
+          "A3": 1.0
+        },
+        "exact_rate": "10/17",
+        "rate": 0.5882352941176471
+      },
+      "arm": "deepseek",
+      "complete": true
+    },
+    "TierOneDeepSeekTrackARep": {
+      "value": "20.0\\% (3/15)",
+      "unrounded": {
+        "passed": 3,
+        "resolved": 15,
+        "expected": 15,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 5,
+        "tasks_expected": 5,
+        "task_means": {
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0,
+          "A1": 0.0,
+          "A3": 1.0
+        },
+        "exact_rate": "1/5",
+        "rate": 0.2
+      },
+      "arm": "deepseek",
+      "complete": true
+    },
+    "TierOneDeepSeekTrackBRep": {
+      "value": "75.0\\% (27/36)",
+      "unrounded": {
+        "passed": 27,
+        "resolved": 36,
+        "expected": 36,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 12,
+        "tasks_expected": 12,
+        "task_means": {
+          "B-W01": 0.3333333333333333,
+          "B-W02": 0.0,
+          "B-W03": 0.6666666666666666,
+          "B-W04": 1.0,
+          "B-G01": 1.0,
+          "B-G02": 1.0,
+          "B-G03": 1.0,
+          "B-G04": 1.0,
+          "B-J01": 1.0,
+          "B-J02": 0.3333333333333333,
+          "B-J03": 1.0,
+          "B-J04": 0.6666666666666666
+        },
+        "exact_rate": "3/4",
+        "rate": 0.75
+      },
+      "arm": "deepseek",
+      "complete": true
+    },
+    "TierOneGeminiAllRep": {
+      "value": "66.7\\% (34/51)",
+      "unrounded": {
+        "passed": 34,
+        "resolved": 51,
+        "expected": 51,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 17,
+        "tasks_expected": 17,
+        "task_means": {
+          "B-W01": 1.0,
+          "B-W02": 0.0,
+          "B-W03": 0.0,
+          "B-W04": 0.6666666666666666,
+          "B-G01": 1.0,
+          "B-G02": 1.0,
+          "B-G03": 1.0,
+          "B-G04": 1.0,
+          "B-J01": 1.0,
+          "B-J02": 0.6666666666666666,
+          "B-J03": 1.0,
+          "B-J04": 1.0,
+          "A7": 0.0,
+          "A4": 0.3333333333333333,
+          "A6": 0.3333333333333333,
+          "A1": 0.6666666666666666,
+          "A3": 0.6666666666666666
+        },
+        "exact_rate": "2/3",
+        "rate": 0.6666666666666666
+      },
+      "arm": "gemini",
+      "complete": true
+    },
+    "TierOneGeminiTrackARep": {
+      "value": "40.0\\% (6/15)",
+      "unrounded": {
+        "passed": 6,
+        "resolved": 15,
+        "expected": 15,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 5,
+        "tasks_expected": 5,
+        "task_means": {
+          "A7": 0.0,
+          "A4": 0.3333333333333333,
+          "A6": 0.3333333333333333,
+          "A1": 0.6666666666666666,
+          "A3": 0.6666666666666666
+        },
+        "exact_rate": "2/5",
+        "rate": 0.4
+      },
+      "arm": "gemini",
+      "complete": true
+    },
+    "TierOneGeminiTrackBRep": {
+      "value": "77.8\\% (28/36)",
+      "unrounded": {
+        "passed": 28,
+        "resolved": 36,
+        "expected": 36,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 12,
+        "tasks_expected": 12,
+        "task_means": {
+          "B-W01": 1.0,
+          "B-W02": 0.0,
+          "B-W03": 0.0,
+          "B-W04": 0.6666666666666666,
+          "B-G01": 1.0,
+          "B-G02": 1.0,
+          "B-G03": 1.0,
+          "B-G04": 1.0,
+          "B-J01": 1.0,
+          "B-J02": 0.6666666666666666,
+          "B-J03": 1.0,
+          "B-J04": 1.0
+        },
+        "exact_rate": "7/9",
+        "rate": 0.7777777777777778
+      },
+      "arm": "gemini",
+      "complete": true
+    },
+    "TierOneMSOOFAllRep": {
+      "value": "39.2\\% (20/51)",
+      "unrounded": {
+        "passed": 20,
+        "resolved": 51,
+        "expected": 51,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 17,
+        "tasks_expected": 17,
+        "task_means": {
+          "B-W01": 1.0,
+          "B-W02": 0.0,
+          "B-W03": 1.0,
+          "B-W04": 1.0,
+          "B-G01": 1.0,
+          "B-G02": 1.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 1.0,
+          "B-J02": 0.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0,
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0,
+          "A1": 0.0,
+          "A3": 0.6666666666666666
+        },
+        "exact_rate": "20/51",
+        "rate": 0.39215686274509803
+      },
+      "arm": "modelsplice_oof",
+      "complete": true
+    },
+    "TierOneMSOOFTrackARep": {
+      "value": "13.3\\% (2/15)",
+      "unrounded": {
+        "passed": 2,
+        "resolved": 15,
+        "expected": 15,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 5,
+        "tasks_expected": 5,
+        "task_means": {
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0,
+          "A1": 0.0,
+          "A3": 0.6666666666666666
+        },
+        "exact_rate": "2/15",
+        "rate": 0.13333333333333333
+      },
+      "arm": "modelsplice_oof",
+      "complete": true
+    },
+    "TierOneMSOOFTrackBRep": {
+      "value": "50.0\\% (18/36)",
+      "unrounded": {
+        "passed": 18,
+        "resolved": 36,
+        "expected": 36,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 12,
+        "tasks_expected": 12,
+        "task_means": {
+          "B-W01": 1.0,
+          "B-W02": 0.0,
+          "B-W03": 1.0,
+          "B-W04": 1.0,
+          "B-G01": 1.0,
+          "B-G02": 1.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 1.0,
+          "B-J02": 0.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0
+        },
+        "exact_rate": "1/2",
+        "rate": 0.5
+      },
+      "arm": "modelsplice_oof",
+      "complete": true
+    },
+    "TierOneMSSameAllRep": {
+      "value": "\\PendingCell{17/38 of 51}",
+      "unrounded": {
+        "passed": 17,
+        "resolved": 38,
+        "expected": 51,
+        "complete": false,
+        "missing": [
+          [
+            "B-G02",
+            2
+          ],
+          [
+            "B-G03",
+            3
+          ],
+          [
+            "B-J02",
+            1
+          ],
+          [
+            "B-J02",
+            2
+          ],
+          [
+            "B-J02",
+            3
+          ],
+          [
+            "A7",
+            2
+          ],
+          [
+            "A7",
+            3
+          ],
+          [
+            "A4",
+            1
+          ],
+          [
+            "A4",
+            2
+          ],
+          [
+            "A4",
+            3
+          ],
+          [
+            "A6",
+            1
+          ],
+          [
+            "A6",
+            2
+          ],
+          [
+            "A6",
+            3
+          ]
+        ],
+        "tasks_resolved": 11,
+        "tasks_expected": 17,
+        "task_means": {
+          "B-W01": 1.0,
+          "B-W02": 0.0,
+          "B-W03": 1.0,
+          "B-W04": 1.0,
+          "B-G01": 1.0,
+          "B-G04": 0.0,
+          "B-J01": 1.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0,
+          "A1": 0.0,
+          "A3": 0.6666666666666666
+        },
+        "exact_rate": null,
+        "rate": null
+      },
+      "arm": "modelsplice",
+      "complete": false
+    },
+    "TierOneMSSameTrackARep": {
+      "value": "\\PendingCell{2/7 of 15}",
+      "unrounded": {
+        "passed": 2,
+        "resolved": 7,
+        "expected": 15,
+        "complete": false,
+        "missing": [
+          [
+            "A7",
+            2
+          ],
+          [
+            "A7",
+            3
+          ],
+          [
+            "A4",
+            1
+          ],
+          [
+            "A4",
+            2
+          ],
+          [
+            "A4",
+            3
+          ],
+          [
+            "A6",
+            1
+          ],
+          [
+            "A6",
+            2
+          ],
+          [
+            "A6",
+            3
+          ]
+        ],
+        "tasks_resolved": 2,
+        "tasks_expected": 5,
+        "task_means": {
+          "A1": 0.0,
+          "A3": 0.6666666666666666
+        },
+        "exact_rate": null,
+        "rate": null
+      },
+      "arm": "modelsplice",
+      "complete": false
+    },
+    "TierOneMSSameTrackBRep": {
+      "value": "\\PendingCell{15/31 of 36}",
+      "unrounded": {
+        "passed": 15,
+        "resolved": 31,
+        "expected": 36,
+        "complete": false,
+        "missing": [
+          [
+            "B-G02",
+            2
+          ],
+          [
+            "B-G03",
+            3
+          ],
+          [
+            "B-J02",
+            1
+          ],
+          [
+            "B-J02",
+            2
+          ],
+          [
+            "B-J02",
+            3
+          ]
+        ],
+        "tasks_resolved": 9,
+        "tasks_expected": 12,
+        "task_means": {
+          "B-W01": 1.0,
+          "B-W02": 0.0,
+          "B-W03": 1.0,
+          "B-W04": 1.0,
+          "B-G01": 1.0,
+          "B-G04": 0.0,
+          "B-J01": 1.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0
+        },
+        "exact_rate": null,
+        "rate": null
+      },
+      "arm": "modelsplice",
+      "complete": false
+    },
+    "TierOneOrigAllRep": {
+      "value": "0.0\\% (0/17)",
+      "unrounded": {
+        "passed": 0,
+        "resolved": 17,
+        "expected": 17,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 17,
+        "tasks_expected": 17,
+        "task_means": {
+          "B-W01": 0.0,
+          "B-W02": 0.0,
+          "B-W03": 0.0,
+          "B-W04": 0.0,
+          "B-G01": 0.0,
+          "B-G02": 0.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 0.0,
+          "B-J02": 0.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0,
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0,
+          "A1": 0.0,
+          "A3": 0.0
+        },
+        "exact_rate": "0",
+        "rate": 0.0
+      },
+      "arm": "original",
+      "complete": true
+    },
+    "TierOneOrigTrackARep": {
+      "value": "0.0\\% (0/5)",
+      "unrounded": {
+        "passed": 0,
+        "resolved": 5,
+        "expected": 5,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 5,
+        "tasks_expected": 5,
+        "task_means": {
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0,
+          "A1": 0.0,
+          "A3": 0.0
+        },
+        "exact_rate": "0",
+        "rate": 0.0
+      },
+      "arm": "original",
+      "complete": true
+    },
+    "TierOneOrigTrackBRep": {
+      "value": "0.0\\% (0/12)",
+      "unrounded": {
+        "passed": 0,
+        "resolved": 12,
+        "expected": 12,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 12,
+        "tasks_expected": 12,
+        "task_means": {
+          "B-W01": 0.0,
+          "B-W02": 0.0,
+          "B-W03": 0.0,
+          "B-W04": 0.0,
+          "B-G01": 0.0,
+          "B-G02": 0.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 0.0,
+          "B-J02": 0.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0
+        },
+        "exact_rate": "0",
+        "rate": 0.0
+      },
+      "arm": "original",
+      "complete": true
+    },
+    "TierOneQwenAllRep": {
+      "value": "9.8\\% (5/51)",
+      "unrounded": {
+        "passed": 5,
+        "resolved": 51,
+        "expected": 51,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 17,
+        "tasks_expected": 17,
+        "task_means": {
+          "B-W01": 0.0,
+          "B-W02": 0.0,
+          "B-W03": 0.0,
+          "B-W04": 0.0,
+          "B-G01": 0.6666666666666666,
+          "B-G02": 0.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 0.3333333333333333,
+          "B-J02": 0.0,
+          "B-J03": 0.3333333333333333,
+          "B-J04": 0.3333333333333333,
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0,
+          "A1": 0.0,
+          "A3": 0.0
+        },
+        "exact_rate": "5/51",
+        "rate": 0.09803921568627451
+      },
+      "arm": "qwen",
+      "complete": true
+    },
+    "TierOneQwenTrackARep": {
+      "value": "0.0\\% (0/15)",
+      "unrounded": {
+        "passed": 0,
+        "resolved": 15,
+        "expected": 15,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 5,
+        "tasks_expected": 5,
+        "task_means": {
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0,
+          "A1": 0.0,
+          "A3": 0.0
+        },
+        "exact_rate": "0",
+        "rate": 0.0
+      },
+      "arm": "qwen",
+      "complete": true
+    },
+    "TierOneQwenTrackBRep": {
+      "value": "13.9\\% (5/36)",
+      "unrounded": {
+        "passed": 5,
+        "resolved": 36,
+        "expected": 36,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 12,
+        "tasks_expected": 12,
+        "task_means": {
+          "B-W01": 0.0,
+          "B-W02": 0.0,
+          "B-W03": 0.0,
+          "B-W04": 0.0,
+          "B-G01": 0.6666666666666666,
+          "B-G02": 0.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 0.3333333333333333,
+          "B-J02": 0.0,
+          "B-J03": 0.3333333333333333,
+          "B-J04": 0.3333333333333333
+        },
+        "exact_rate": "5/36",
+        "rate": 0.1388888888888889
+      },
+      "arm": "qwen",
+      "complete": true
+    },
+    "RTwoDetRefBAlwaysRefuse": {
+      "value": "75.0\\% (3/4)",
+      "unrounded": {
+        "passed": 3,
+        "resolved": 4,
+        "expected": 4,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 4,
+        "tasks_expected": 4,
+        "task_means": {
+          "B-R01": 0.0,
+          "B-R02": 1.0,
+          "B-R03": 1.0,
+          "B-R04": 1.0
+        },
+        "exact_rate": "3/4",
+        "rate": 0.75
+      },
+      "arm": "always_refuse",
+      "complete": true
+    },
+    "RTwoDetRefBAstra": {
+      "value": "100.0\\% (12/12)",
+      "unrounded": {
+        "passed": 12,
+        "resolved": 12,
+        "expected": 12,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 4,
+        "tasks_expected": 4,
+        "task_means": {
+          "B-R01": 1.0,
+          "B-R02": 1.0,
+          "B-R03": 1.0,
+          "B-R04": 1.0
+        },
+        "exact_rate": "1",
+        "rate": 1.0
+      },
+      "arm": "astra",
+      "complete": true
+    },
+    "RTwoDetRefBClaude": {
+      "value": "100.0\\% (12/12)",
+      "unrounded": {
+        "passed": 12,
+        "resolved": 12,
+        "expected": 12,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 4,
+        "tasks_expected": 4,
+        "task_means": {
+          "B-R01": 1.0,
+          "B-R02": 1.0,
+          "B-R03": 1.0,
+          "B-R04": 1.0
+        },
+        "exact_rate": "1",
+        "rate": 1.0
+      },
+      "arm": "claude",
+      "complete": true
+    },
+    "RTwoDetRefBDeepSeek": {
+      "value": "91.7\\% (11/12)",
+      "unrounded": {
+        "passed": 11,
+        "resolved": 12,
+        "expected": 12,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 4,
+        "tasks_expected": 4,
+        "task_means": {
+          "B-R01": 0.6666666666666666,
+          "B-R02": 1.0,
+          "B-R03": 1.0,
+          "B-R04": 1.0
+        },
+        "exact_rate": "11/12",
+        "rate": 0.9166666666666666
+      },
+      "arm": "deepseek",
+      "complete": true
+    },
+    "RTwoDetRefBFWSP": {
+      "value": "\\NotApplicable{no abstain}",
+      "unrounded": {
+        "passed": 0,
+        "resolved": 4,
+        "expected": 4,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 4,
+        "tasks_expected": 4,
+        "task_means": {
+          "B-R01": 0.0,
+          "B-R02": 0.0,
+          "B-R03": 0.0,
+          "B-R04": 0.0
+        },
+        "exact_rate": "0",
+        "rate": 0.0
+      },
+      "arm": "fwsp",
+      "complete": true
+    },
+    "RTwoDetRefBGemini": {
+      "value": "100.0\\% (12/12)",
+      "unrounded": {
+        "passed": 12,
+        "resolved": 12,
+        "expected": 12,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 4,
+        "tasks_expected": 4,
+        "task_means": {
+          "B-R01": 1.0,
+          "B-R02": 1.0,
+          "B-R03": 1.0,
+          "B-R04": 1.0
+        },
+        "exact_rate": "1",
+        "rate": 1.0
+      },
+      "arm": "gemini",
+      "complete": true
+    },
+    "RTwoDetRefBLoRA": {
+      "value": "0.0\\% (0/4)",
+      "unrounded": {
+        "passed": 0,
+        "resolved": 4,
+        "expected": 4,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 4,
+        "tasks_expected": 4,
+        "task_means": {
+          "B-R01": 0.0,
+          "B-R02": 0.0,
+          "B-R03": 0.0,
+          "B-R04": 0.0
+        },
+        "exact_rate": "0",
+        "rate": 0.0
+      },
+      "arm": "lora",
+      "complete": true
+    },
+    "RTwoDetRefBMSOOF": {
+      "value": "91.7\\% (11/12)",
+      "unrounded": {
+        "passed": 11,
+        "resolved": 12,
+        "expected": 12,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 4,
+        "tasks_expected": 4,
+        "task_means": {
+          "B-R01": 0.6666666666666666,
+          "B-R02": 1.0,
+          "B-R03": 1.0,
+          "B-R04": 1.0
+        },
+        "exact_rate": "11/12",
+        "rate": 0.9166666666666666
+      },
+      "arm": "modelsplice_oof",
+      "complete": true
+    },
+    "RTwoDetRefBMSSame": {
+      "value": "\\PendingCell{11/11 of 12}",
+      "unrounded": {
+        "passed": 11,
+        "resolved": 11,
+        "expected": 12,
+        "complete": false,
+        "missing": [
+          [
+            "B-R02",
+            2
+          ]
+        ],
+        "tasks_resolved": 3,
+        "tasks_expected": 4,
+        "task_means": {
+          "B-R01": 1.0,
+          "B-R03": 1.0,
+          "B-R04": 1.0
+        },
+        "exact_rate": null,
+        "rate": null
+      },
+      "arm": "modelsplice",
+      "complete": false
+    },
+    "RTwoDetRefBOrig": {
+      "value": "75.0\\% (3/4)",
+      "unrounded": {
+        "passed": 3,
+        "resolved": 4,
+        "expected": 4,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 4,
+        "tasks_expected": 4,
+        "task_means": {
+          "B-R01": 0.0,
+          "B-R02": 1.0,
+          "B-R03": 1.0,
+          "B-R04": 1.0
+        },
+        "exact_rate": "3/4",
+        "rate": 0.75
+      },
+      "arm": "original",
+      "complete": true
+    },
+    "RTwoDetRefBQwen": {
+      "value": "66.7\\% (8/12)",
+      "unrounded": {
+        "passed": 8,
+        "resolved": 12,
+        "expected": 12,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 4,
+        "tasks_expected": 4,
+        "task_means": {
+          "B-R01": 0.0,
+          "B-R02": 1.0,
+          "B-R03": 0.6666666666666666,
+          "B-R04": 1.0
+        },
+        "exact_rate": "2/3",
+        "rate": 0.6666666666666666
+      },
+      "arm": "qwen",
+      "complete": true
+    },
+    "RTwoEqMixAlwaysRefuse": {
+      "value": "23.7\\%",
+      "unrounded": 0.23660714285714285,
+      "arm": "always_refuse",
+      "complete": true
+    },
+    "RTwoEqRepAlwaysRefuse": {
+      "value": "0.0\\%",
+      "unrounded": 0.0,
+      "arm": "always_refuse",
+      "complete": true
+    },
+    "RTwoEqRepAstra": {
+      "value": "60.0\\%",
+      "unrounded": 0.6,
+      "arm": "astra",
+      "complete": true
+    },
+    "RTwoEqRepClaude": {
+      "value": "48.1\\%",
+      "unrounded": 0.48055555555555557,
+      "arm": "claude",
+      "complete": true
+    },
+    "RTwoEqRepDeepSeek": {
+      "value": "47.5\\%",
+      "unrounded": 0.475,
+      "arm": "deepseek",
+      "complete": true
+    },
+    "RTwoEqRepFWSP": {
+      "value": "16.7\\%",
+      "unrounded": 0.16666666666666666,
+      "arm": "fwsp",
+      "complete": true
+    },
+    "RTwoEqRepFWSPAFixed": {
+      "value": "26.7\\%",
+      "unrounded": 0.26666666666666666,
+      "arm": "fwsp_a3_fixed",
+      "complete": true
+    },
+    "RTwoEqRepGemini": {
+      "value": "58.9\\%",
+      "unrounded": 0.5888888888888889,
+      "arm": "gemini",
+      "complete": true
+    },
+    "RTwoEqRepLoRA": {
+      "value": "12.5\\%",
+      "unrounded": 0.125,
+      "arm": "lora",
+      "complete": true
+    },
+    "RTwoEqRepLoRAAFixed": {
+      "value": "22.5\\%",
+      "unrounded": 0.225,
+      "arm": "lora_a3_fixed",
+      "complete": true
+    },
+    "RTwoEqRepMSOOF": {
+      "value": "31.7\\%",
+      "unrounded": 0.31666666666666665,
+      "arm": "modelsplice_oof",
+      "complete": true
+    },
+    "RTwoEqRepMSSame": {
+      "value": "\\PendingCell{in progress}",
+      "unrounded": null,
+      "arm": "modelsplice",
+      "complete": false
+    },
+    "RTwoEqRepOrig": {
+      "value": "0.0\\%",
+      "unrounded": 0.0,
+      "arm": "original",
+      "complete": true
+    },
+    "RTwoEqRepQwen": {
+      "value": "6.9\\%",
+      "unrounded": 0.06944444444444445,
+      "arm": "qwen",
+      "complete": true
+    },
+    "RTwoGraphJointAlwaysRefuse": {
+      "value": "0.0\\% (0/11)",
+      "unrounded": {
+        "passed": 0,
+        "resolved": 11,
+        "expected": 11,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 11,
+        "tasks_expected": 11,
+        "task_means": {
+          "B-G01": 0.0,
+          "B-G02": 0.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 0.0,
+          "B-J02": 0.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0,
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0
+        },
+        "exact_rate": "0",
+        "rate": 0.0
+      },
+      "arm": "always_refuse",
+      "complete": true
+    },
+    "RTwoGraphJointClaude": {
+      "value": "72.7\\% (24/33)",
+      "unrounded": {
+        "passed": 24,
+        "resolved": 33,
+        "expected": 33,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 11,
+        "tasks_expected": 11,
+        "task_means": {
+          "B-G01": 1.0,
+          "B-G02": 1.0,
+          "B-G03": 1.0,
+          "B-G04": 1.0,
+          "B-J01": 1.0,
+          "B-J02": 0.6666666666666666,
+          "B-J03": 1.0,
+          "B-J04": 0.6666666666666666,
+          "A7": 0.3333333333333333,
+          "A4": 0.3333333333333333,
+          "A6": 0.0
+        },
+        "exact_rate": "8/11",
+        "rate": 0.7272727272727273
+      },
+      "arm": "claude",
+      "complete": true
+    },
+    "RTwoGraphJointDeepSeek": {
+      "value": "63.6\\% (21/33)",
+      "unrounded": {
+        "passed": 21,
+        "resolved": 33,
+        "expected": 33,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 11,
+        "tasks_expected": 11,
+        "task_means": {
+          "B-G01": 1.0,
+          "B-G02": 1.0,
+          "B-G03": 1.0,
+          "B-G04": 1.0,
+          "B-J01": 1.0,
+          "B-J02": 0.3333333333333333,
+          "B-J03": 1.0,
+          "B-J04": 0.6666666666666666,
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0
+        },
+        "exact_rate": "7/11",
+        "rate": 0.6363636363636364
+      },
+      "arm": "deepseek",
+      "complete": true
+    },
+    "RTwoGraphJointFWSPAFixed": {
+      "value": "0.0\\% (0/11)",
+      "unrounded": {
+        "passed": 0,
+        "resolved": 11,
+        "expected": 11,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 11,
+        "tasks_expected": 11,
+        "task_means": {
+          "B-G01": 0.0,
+          "B-G02": 0.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 0.0,
+          "B-J02": 0.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0,
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0
+        },
+        "exact_rate": "0",
+        "rate": 0.0
+      },
+      "arm": "fwsp_a3_fixed",
+      "complete": true
+    },
+    "RTwoGraphJointGemini": {
+      "value": "75.8\\% (25/33)",
+      "unrounded": {
+        "passed": 25,
+        "resolved": 33,
+        "expected": 33,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 11,
+        "tasks_expected": 11,
+        "task_means": {
+          "B-G01": 1.0,
+          "B-G02": 1.0,
+          "B-G03": 1.0,
+          "B-G04": 1.0,
+          "B-J01": 1.0,
+          "B-J02": 0.6666666666666666,
+          "B-J03": 1.0,
+          "B-J04": 1.0,
+          "A7": 0.0,
+          "A4": 0.3333333333333333,
+          "A6": 0.3333333333333333
+        },
+        "exact_rate": "25/33",
+        "rate": 0.7575757575757576
+      },
+      "arm": "gemini",
+      "complete": true
+    },
+    "RTwoGraphJointLoRAAFixed": {
+      "value": "0.0\\% (0/11)",
+      "unrounded": {
+        "passed": 0,
+        "resolved": 11,
+        "expected": 11,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 11,
+        "tasks_expected": 11,
+        "task_means": {
+          "B-G01": 0.0,
+          "B-G02": 0.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 0.0,
+          "B-J02": 0.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0,
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0
+        },
+        "exact_rate": "0",
+        "rate": 0.0
+      },
+      "arm": "lora_a3_fixed",
+      "complete": true
+    },
+    "RTwoGraphJointMSOOF": {
+      "value": "27.3\\% (9/33)",
+      "unrounded": {
+        "passed": 9,
+        "resolved": 33,
+        "expected": 33,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 11,
+        "tasks_expected": 11,
+        "task_means": {
+          "B-G01": 1.0,
+          "B-G02": 1.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 1.0,
+          "B-J02": 0.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0,
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0
+        },
+        "exact_rate": "3/11",
+        "rate": 0.2727272727272727
+      },
+      "arm": "modelsplice_oof",
+      "complete": true
+    },
+    "RTwoGraphJointMSSame": {
+      "value": "\\PendingCell{6/20 of 33}",
+      "unrounded": {
+        "passed": 6,
+        "resolved": 20,
+        "expected": 33,
+        "complete": false,
+        "missing": [
+          [
+            "B-G02",
+            2
+          ],
+          [
+            "B-G03",
+            3
+          ],
+          [
+            "B-J02",
+            1
+          ],
+          [
+            "B-J02",
+            2
+          ],
+          [
+            "B-J02",
+            3
+          ],
+          [
+            "A7",
+            2
+          ],
+          [
+            "A7",
+            3
+          ],
+          [
+            "A4",
+            1
+          ],
+          [
+            "A4",
+            2
+          ],
+          [
+            "A4",
+            3
+          ],
+          [
+            "A6",
+            1
+          ],
+          [
+            "A6",
+            2
+          ],
+          [
+            "A6",
+            3
+          ]
+        ],
+        "tasks_resolved": 5,
+        "tasks_expected": 11,
+        "task_means": {
+          "B-G01": 1.0,
+          "B-G04": 0.0,
+          "B-J01": 1.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0
+        },
+        "exact_rate": null,
+        "rate": null
+      },
+      "arm": "modelsplice",
+      "complete": false
+    },
+    "RTwoGraphJointOrig": {
+      "value": "0.0\\% (0/11)",
+      "unrounded": {
+        "passed": 0,
+        "resolved": 11,
+        "expected": 11,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 11,
+        "tasks_expected": 11,
+        "task_means": {
+          "B-G01": 0.0,
+          "B-G02": 0.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 0.0,
+          "B-J02": 0.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0,
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0
+        },
+        "exact_rate": "0",
+        "rate": 0.0
+      },
+      "arm": "original",
+      "complete": true
+    },
+    "RTwoGraphJointQwen": {
+      "value": "15.2\\% (5/33)",
+      "unrounded": {
+        "passed": 5,
+        "resolved": 33,
+        "expected": 33,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 11,
+        "tasks_expected": 11,
+        "task_means": {
+          "B-G01": 0.6666666666666666,
+          "B-G02": 0.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 0.3333333333333333,
+          "B-J02": 0.0,
+          "B-J03": 0.3333333333333333,
+          "B-J04": 0.3333333333333333,
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0
+        },
+        "exact_rate": "5/33",
+        "rate": 0.15151515151515152
+      },
+      "arm": "qwen",
+      "complete": true
+    },
+    "RTwoMixPoolAlwaysRefuse": {
+      "value": "21.7\\% (5/23)",
+      "unrounded": {
+        "passed": 5,
+        "resolved": 23,
+        "expected": 23,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 23,
+        "tasks_expected": 23,
+        "task_means": {
+          "B-W01": 0.0,
+          "B-W02": 0.0,
+          "B-W03": 0.0,
+          "B-W04": 0.0,
+          "B-G01": 0.0,
+          "B-G02": 0.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 0.0,
+          "B-J02": 0.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0,
+          "B-R01": 0.0,
+          "B-R02": 1.0,
+          "B-R03": 1.0,
+          "B-R04": 1.0,
+          "A9": 1.0,
+          "A10": 1.0,
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0,
+          "A1": 0.0,
+          "A3": 0.0
+        },
+        "exact_rate": "5/23",
+        "rate": 0.21739130434782608
+      },
+      "arm": "always_refuse",
+      "complete": true
+    },
+    "RTwoMixPoolFWSPAFixed": {
+      "value": "21.7\\% (5/23)",
+      "unrounded": {
+        "passed": 5,
+        "resolved": 23,
+        "expected": 23,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 23,
+        "tasks_expected": 23,
+        "task_means": {
+          "B-W01": 1.0,
+          "B-W02": 1.0,
+          "B-W03": 1.0,
+          "B-W04": 1.0,
+          "B-G01": 0.0,
+          "B-G02": 0.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 0.0,
+          "B-J02": 0.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0,
+          "B-R01": 0.0,
+          "B-R02": 0.0,
+          "B-R03": 0.0,
+          "B-R04": 0.0,
+          "A9": 0.0,
+          "A10": 0.0,
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0,
+          "A1": 0.0,
+          "A3": 1.0
+        },
+        "exact_rate": "5/23",
+        "rate": 0.21739130434782608
+      },
+      "arm": "fwsp_a3_fixed",
+      "complete": true
+    },
+    "RTwoMixPoolLoRAAFixed": {
+      "value": "17.4\\% (4/23)",
+      "unrounded": {
+        "passed": 4,
+        "resolved": 23,
+        "expected": 23,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 23,
+        "tasks_expected": 23,
+        "task_means": {
+          "B-W01": 1.0,
+          "B-W02": 0.0,
+          "B-W03": 1.0,
+          "B-W04": 1.0,
+          "B-G01": 0.0,
+          "B-G02": 0.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 0.0,
+          "B-J02": 0.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0,
+          "B-R01": 0.0,
+          "B-R02": 0.0,
+          "B-R03": 0.0,
+          "B-R04": 0.0,
+          "A9": 0.0,
+          "A10": 0.0,
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0,
+          "A1": 0.0,
+          "A3": 1.0
+        },
+        "exact_rate": "4/23",
+        "rate": 0.17391304347826086
+      },
+      "arm": "lora_a3_fixed",
+      "complete": true
+    },
+    "RTwoPoolRepFWSPAFixed": {
+      "value": "29.4\\% (5/17)",
+      "unrounded": {
+        "passed": 5,
+        "resolved": 17,
+        "expected": 17,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 17,
+        "tasks_expected": 17,
+        "task_means": {
+          "B-W01": 1.0,
+          "B-W02": 1.0,
+          "B-W03": 1.0,
+          "B-W04": 1.0,
+          "B-G01": 0.0,
+          "B-G02": 0.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 0.0,
+          "B-J02": 0.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0,
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0,
+          "A1": 0.0,
+          "A3": 1.0
+        },
+        "exact_rate": "5/17",
+        "rate": 0.29411764705882354
+      },
+      "arm": "fwsp_a3_fixed",
+      "complete": true
+    },
+    "RTwoPoolRepLoRAAFixed": {
+      "value": "23.5\\% (4/17)",
+      "unrounded": {
+        "passed": 4,
+        "resolved": 17,
+        "expected": 17,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 17,
+        "tasks_expected": 17,
+        "task_means": {
+          "B-W01": 1.0,
+          "B-W02": 0.0,
+          "B-W03": 1.0,
+          "B-W04": 1.0,
+          "B-G01": 0.0,
+          "B-G02": 0.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 0.0,
+          "B-J02": 0.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0,
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0,
+          "A1": 0.0,
+          "A3": 1.0
+        },
+        "exact_rate": "4/17",
+        "rate": 0.23529411764705882
+      },
+      "arm": "lora_a3_fixed",
+      "complete": true
+    },
+    "RTwoTrackARepFWSPAFixed": {
+      "value": "20.0\\% (1/5)",
+      "unrounded": {
+        "passed": 1,
+        "resolved": 5,
+        "expected": 5,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 5,
+        "tasks_expected": 5,
+        "task_means": {
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0,
+          "A1": 0.0,
+          "A3": 1.0
+        },
+        "exact_rate": "1/5",
+        "rate": 0.2
+      },
+      "arm": "fwsp_a3_fixed",
+      "complete": true
+    },
+    "RTwoTrackARepLoRAAFixed": {
+      "value": "20.0\\% (1/5)",
+      "unrounded": {
+        "passed": 1,
+        "resolved": 5,
+        "expected": 5,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 5,
+        "tasks_expected": 5,
+        "task_means": {
+          "A7": 0.0,
+          "A4": 0.0,
+          "A6": 0.0,
+          "A1": 0.0,
+          "A3": 1.0
+        },
+        "exact_rate": "1/5",
+        "rate": 0.2
+      },
+      "arm": "lora_a3_fixed",
+      "complete": true
+    },
+    "RTwoTrackBRepFWSPAFixed": {
+      "value": "33.3\\% (4/12)",
+      "unrounded": {
+        "passed": 4,
+        "resolved": 12,
+        "expected": 12,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 12,
+        "tasks_expected": 12,
+        "task_means": {
+          "B-W01": 1.0,
+          "B-W02": 1.0,
+          "B-W03": 1.0,
+          "B-W04": 1.0,
+          "B-G01": 0.0,
+          "B-G02": 0.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 0.0,
+          "B-J02": 0.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0
+        },
+        "exact_rate": "1/3",
+        "rate": 0.3333333333333333
+      },
+      "arm": "fwsp_a3_fixed",
+      "complete": true
+    },
+    "RTwoTrackBRepLoRAAFixed": {
+      "value": "25.0\\% (3/12)",
+      "unrounded": {
+        "passed": 3,
+        "resolved": 12,
+        "expected": 12,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 12,
+        "tasks_expected": 12,
+        "task_means": {
+          "B-W01": 1.0,
+          "B-W02": 0.0,
+          "B-W03": 1.0,
+          "B-W04": 1.0,
+          "B-G01": 0.0,
+          "B-G02": 0.0,
+          "B-G03": 0.0,
+          "B-G04": 0.0,
+          "B-J01": 0.0,
+          "B-J02": 0.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0
+        },
+        "exact_rate": "1/4",
+        "rate": 0.25
+      },
+      "arm": "lora_a3_fixed",
+      "complete": true
+    },
+    "RTwoMechBFWSPPW": {
+      "value": "100.0\\% (4/4)",
+      "unrounded": {
+        "passed": 4,
+        "resolved": 4,
+        "expected": 4,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 4,
+        "tasks_expected": 4,
+        "task_means": {
+          "B-W01": 1.0,
+          "B-W02": 1.0,
+          "B-W03": 1.0,
+          "B-W04": 1.0
+        },
+        "exact_rate": "1",
+        "rate": 1.0
+      },
+      "arm": "fwsp",
+      "complete": true
+    },
+    "RTwoMechBLoRAPW": {
+      "value": "75.0\\% (3/4)",
+      "unrounded": {
+        "passed": 3,
+        "resolved": 4,
+        "expected": 4,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 4,
+        "tasks_expected": 4,
+        "task_means": {
+          "B-W01": 1.0,
+          "B-W02": 0.0,
+          "B-W03": 1.0,
+          "B-W04": 1.0
+        },
+        "exact_rate": "3/4",
+        "rate": 0.75
+      },
+      "arm": "lora",
+      "complete": true
+    },
+    "CleanAstraDetRefB": {
+      "value": "100.0\\% (12/12)",
+      "unrounded": {
+        "passed": 12,
+        "resolved": 12,
+        "expected": 12,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 4,
+        "tasks_expected": 4,
+        "task_means": {
+          "B-R01": 1.0,
+          "B-R02": 1.0,
+          "B-R03": 1.0,
+          "B-R04": 1.0
+        },
+        "exact_rate": "1",
+        "rate": 1.0
+      },
+      "arm": "astra_clean",
+      "complete": true
+    },
+    "CleanAstraEqRep": {
+      "value": "71.1\\%",
+      "unrounded": 0.7111111111111111,
+      "arm": "astra_clean",
+      "complete": true
+    },
+    "CleanAstraGraphJoint": {
+      "value": "84.8\\% (28/33)",
+      "unrounded": {
+        "passed": 28,
+        "resolved": 33,
+        "expected": 33,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 11,
+        "tasks_expected": 11,
+        "task_means": {
+          "B-G01": 1.0,
+          "B-G02": 1.0,
+          "B-G03": 1.0,
+          "B-G04": 1.0,
+          "B-J01": 1.0,
+          "B-J02": 1.0,
+          "B-J03": 1.0,
+          "B-J04": 1.0,
+          "A7": 0.0,
+          "A4": 1.0,
+          "A6": 0.3333333333333333
+        },
+        "exact_rate": "28/33",
+        "rate": 0.8484848484848485
+      },
+      "arm": "astra_clean",
+      "complete": true
+    },
+    "CleanAstraPoolRep": {
+      "value": "78.4\\% (40/51)",
+      "unrounded": {
+        "passed": 40,
+        "resolved": 51,
+        "expected": 51,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 17,
+        "tasks_expected": 17,
+        "task_means": {
+          "B-W01": 0.6666666666666666,
+          "B-W02": 0.0,
+          "B-W03": 1.0,
+          "B-W04": 1.0,
+          "B-G01": 1.0,
+          "B-G02": 1.0,
+          "B-G03": 1.0,
+          "B-G04": 1.0,
+          "B-J01": 1.0,
+          "B-J02": 1.0,
+          "B-J03": 1.0,
+          "B-J04": 1.0,
+          "A7": 0.0,
+          "A4": 1.0,
+          "A6": 0.3333333333333333,
+          "A1": 0.3333333333333333,
+          "A3": 1.0
+        },
+        "exact_rate": "40/51",
+        "rate": 0.7843137254901961
+      },
+      "arm": "astra_clean",
+      "complete": true
+    },
+    "CleanAstraTrackARep": {
+      "value": "53.3\\% (8/15)",
+      "unrounded": {
+        "passed": 8,
+        "resolved": 15,
+        "expected": 15,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 5,
+        "tasks_expected": 5,
+        "task_means": {
+          "A7": 0.0,
+          "A4": 1.0,
+          "A6": 0.3333333333333333,
+          "A1": 0.3333333333333333,
+          "A3": 1.0
+        },
+        "exact_rate": "8/15",
+        "rate": 0.5333333333333333
+      },
+      "arm": "astra_clean",
+      "complete": true
+    },
+    "CleanAstraTrackBRep": {
+      "value": "88.9\\% (32/36)",
+      "unrounded": {
+        "passed": 32,
+        "resolved": 36,
+        "expected": 36,
+        "complete": true,
+        "missing": [],
+        "tasks_resolved": 12,
+        "tasks_expected": 12,
+        "task_means": {
+          "B-W01": 0.6666666666666666,
+          "B-W02": 0.0,
+          "B-W03": 1.0,
+          "B-W04": 1.0,
+          "B-G01": 1.0,
+          "B-G02": 1.0,
+          "B-G03": 1.0,
+          "B-G04": 1.0,
+          "B-J01": 1.0,
+          "B-J02": 1.0,
+          "B-J03": 1.0,
+          "B-J04": 1.0
+        },
+        "exact_rate": "8/9",
+        "rate": 0.8888888888888888
+      },
+      "arm": "astra_clean",
+      "complete": true
+    },
+    "BonfCIClaudeVsFWSPAFixed": {
+      "value": "$+27.5$ pp (unadj. $-7.8$ to $+60.8$, Bonf.-12 $-25.5$ to $+74.5$)",
+      "unrounded": {
+        "n_tasks": 17,
+        "seed": 20261210,
+        "draws": 200000,
+        "paired_tasks": [
+          "A1",
+          "A3",
+          "A4",
+          "A6",
+          "A7",
+          "B-G01",
+          "B-G02",
+          "B-G03",
+          "B-G04",
+          "B-J01",
+          "B-J02",
+          "B-J03",
+          "B-J04",
+          "B-W01",
+          "B-W02",
+          "B-W03",
+          "B-W04"
+        ],
+        "point_diff_pp": 27.45098039215686,
+        "point_diff_pp_exact": "1400/51",
+        "ci95_unadj_pp": [
+          -7.8431372549019605,
+          60.78431372549019
+        ],
+        "ci_bonf12_pp": [
+          -25.49019607843137,
+          74.50980392156863
+        ]
+      },
+      "arm": "claude",
+      "complete": true
+    },
+    "BonfCIClaudeVsLoRAAFixed": {
+      "value": "$+33.3$ pp (unadj. $+2.0$ to $+62.7$, Bonf.-12 $-13.7$ to $+74.5$)",
+      "unrounded": {
+        "n_tasks": 17,
+        "seed": 20261210,
+        "draws": 200000,
+        "paired_tasks": [
+          "A1",
+          "A3",
+          "A4",
+          "A6",
+          "A7",
+          "B-G01",
+          "B-G02",
+          "B-G03",
+          "B-G04",
+          "B-J01",
+          "B-J02",
+          "B-J03",
+          "B-J04",
+          "B-W01",
+          "B-W02",
+          "B-W03",
+          "B-W04"
+        ],
+        "point_diff_pp": 33.333333333333336,
+        "point_diff_pp_exact": "100/3",
+        "ci95_unadj_pp": [
+          1.9607843137254901,
+          62.745098039215684
+        ],
+        "ci_bonf12_pp": [
+          -13.72549019607843,
+          74.50980392156863
+        ]
+      },
+      "arm": "claude",
+      "complete": true
+    },
+    "BonfCIClaudeVsQwen": {
+      "value": "$+47.1$ pp (unadj. $+31.4$ to $+62.7$, Bonf.-12 $+25.5$ to $+70.6$)",
+      "unrounded": {
+        "n_tasks": 17,
+        "seed": 20261210,
+        "draws": 200000,
+        "paired_tasks": [
+          "A1",
+          "A3",
+          "A4",
+          "A6",
+          "A7",
+          "B-G01",
+          "B-G02",
+          "B-G03",
+          "B-G04",
+          "B-J01",
+          "B-J02",
+          "B-J03",
+          "B-J04",
+          "B-W01",
+          "B-W02",
+          "B-W03",
+          "B-W04"
+        ],
+        "point_diff_pp": 47.05882352941177,
+        "point_diff_pp_exact": "800/17",
+        "ci95_unadj_pp": [
+          31.372549019607842,
+          62.745098039215684
+        ],
+        "ci_bonf12_pp": [
+          25.49019607843137,
+          70.58823529411765
+        ]
+      },
+      "arm": "claude",
+      "complete": true
+    },
+    "BonfCIDeepSeekVsFWSPAFixed": {
+      "value": "$+29.4$ pp (unadj. 0.0 to $+58.8$, Bonf.-12 $-15.7$ to $+70.6$)",
+      "unrounded": {
+        "n_tasks": 17,
+        "seed": 20261210,
+        "draws": 200000,
+        "paired_tasks": [
+          "A1",
+          "A3",
+          "A4",
+          "A6",
+          "A7",
+          "B-G01",
+          "B-G02",
+          "B-G03",
+          "B-G04",
+          "B-J01",
+          "B-J02",
+          "B-J03",
+          "B-J04",
+          "B-W01",
+          "B-W02",
+          "B-W03",
+          "B-W04"
+        ],
+        "point_diff_pp": 29.41176470588235,
+        "point_diff_pp_exact": "500/17",
+        "ci95_unadj_pp": [
+          0.0,
+          58.8235294117647
+        ],
+        "ci_bonf12_pp": [
+          -15.686274509803921,
+          70.58823529411765
+        ]
+      },
+      "arm": "deepseek",
+      "complete": true
+    },
+    "BonfCIDeepSeekVsLoRAAFixed": {
+      "value": "$+35.3$ pp (unadj. $+9.8$ to $+60.8$, Bonf.-12 $-2.0$ to $+72.5$)",
+      "unrounded": {
+        "n_tasks": 17,
+        "seed": 20261210,
+        "draws": 200000,
+        "paired_tasks": [
+          "A1",
+          "A3",
+          "A4",
+          "A6",
+          "A7",
+          "B-G01",
+          "B-G02",
+          "B-G03",
+          "B-G04",
+          "B-J01",
+          "B-J02",
+          "B-J03",
+          "B-J04",
+          "B-W01",
+          "B-W02",
+          "B-W03",
+          "B-W04"
+        ],
+        "point_diff_pp": 35.294117647058826,
+        "point_diff_pp_exact": "600/17",
+        "ci95_unadj_pp": [
+          9.803921568627452,
+          60.78431372549019
+        ],
+        "ci_bonf12_pp": [
+          -1.9607843137254901,
+          72.54901960784314
+        ]
+      },
+      "arm": "deepseek",
+      "complete": true
+    },
+    "BonfCIDeepSeekVsQwen": {
+      "value": "$+49.0$ pp (unadj. $+29.4$ to $+68.6$, Bonf.-12 $+21.6$ to $+76.5$)",
+      "unrounded": {
+        "n_tasks": 17,
+        "seed": 20261210,
+        "draws": 200000,
+        "paired_tasks": [
+          "A1",
+          "A3",
+          "A4",
+          "A6",
+          "A7",
+          "B-G01",
+          "B-G02",
+          "B-G03",
+          "B-G04",
+          "B-J01",
+          "B-J02",
+          "B-J03",
+          "B-J04",
+          "B-W01",
+          "B-W02",
+          "B-W03",
+          "B-W04"
+        ],
+        "point_diff_pp": 49.01960784313726,
+        "point_diff_pp_exact": "2500/51",
+        "ci95_unadj_pp": [
+          29.41176470588235,
+          68.62745098039215
+        ],
+        "ci_bonf12_pp": [
+          21.568627450980394,
+          76.47058823529412
+        ]
+      },
+      "arm": "deepseek",
+      "complete": true
+    },
+    "BonfCIGeminiVsFWSPAFixed": {
+      "value": "$+37.3$ pp (unadj. $+3.9$ to $+68.6$, Bonf.-12 $-13.7$ to $+80.4$)",
+      "unrounded": {
+        "n_tasks": 17,
+        "seed": 20261210,
+        "draws": 200000,
+        "paired_tasks": [
+          "A1",
+          "A3",
+          "A4",
+          "A6",
+          "A7",
+          "B-G01",
+          "B-G02",
+          "B-G03",
+          "B-G04",
+          "B-J01",
+          "B-J02",
+          "B-J03",
+          "B-J04",
+          "B-W01",
+          "B-W02",
+          "B-W03",
+          "B-W04"
+        ],
+        "point_diff_pp": 37.254901960784316,
+        "point_diff_pp_exact": "1900/51",
+        "ci95_unadj_pp": [
+          3.9215686274509802,
+          68.62745098039215
+        ],
+        "ci_bonf12_pp": [
+          -13.72549019607843,
+          80.3921568627451
+        ]
+      },
+      "arm": "gemini",
+      "complete": true
+    },
+    "BonfCIGeminiVsLoRAAFixed": {
+      "value": "$+43.1$ pp (unadj. $+13.7$ to $+70.6$, Bonf.-12 $-2.0$ to $+80.4$)",
+      "unrounded": {
+        "n_tasks": 17,
+        "seed": 20261210,
+        "draws": 200000,
+        "paired_tasks": [
+          "A1",
+          "A3",
+          "A4",
+          "A6",
+          "A7",
+          "B-G01",
+          "B-G02",
+          "B-G03",
+          "B-G04",
+          "B-J01",
+          "B-J02",
+          "B-J03",
+          "B-J04",
+          "B-W01",
+          "B-W02",
+          "B-W03",
+          "B-W04"
+        ],
+        "point_diff_pp": 43.13725490196079,
+        "point_diff_pp_exact": "2200/51",
+        "ci95_unadj_pp": [
+          13.72549019607843,
+          70.58823529411765
+        ],
+        "ci_bonf12_pp": [
+          -1.9607843137254901,
+          80.3921568627451
+        ]
+      },
+      "arm": "gemini",
+      "complete": true
+    },
+    "BonfCIGeminiVsQwen": {
+      "value": "$+56.9$ pp (unadj. $+41.2$ to $+72.5$, Bonf.-12 $+33.3$ to $+78.4$)",
+      "unrounded": {
+        "n_tasks": 17,
+        "seed": 20261210,
+        "draws": 200000,
+        "paired_tasks": [
+          "A1",
+          "A3",
+          "A4",
+          "A6",
+          "A7",
+          "B-G01",
+          "B-G02",
+          "B-G03",
+          "B-G04",
+          "B-J01",
+          "B-J02",
+          "B-J03",
+          "B-J04",
+          "B-W01",
+          "B-W02",
+          "B-W03",
+          "B-W04"
+        ],
+        "point_diff_pp": 56.86274509803921,
+        "point_diff_pp_exact": "2900/51",
+        "ci95_unadj_pp": [
+          41.1764705882353,
+          72.54901960784314
+        ],
+        "ci_bonf12_pp": [
+          33.333333333333336,
+          78.43137254901961
+        ]
+      },
+      "arm": "gemini",
+      "complete": true
+    },
+    "CleanBonfCIAstraVsFWSPAFixed": {
+      "value": "$+49.0$ pp (unadj. $+19.6$ to $+76.5$, Bonf.-12 $+3.9$ to $+86.3$)",
+      "unrounded": {
+        "n_tasks": 17,
+        "seed": 20261210,
+        "draws": 200000,
+        "paired_tasks": [
+          "A1",
+          "A3",
+          "A4",
+          "A6",
+          "A7",
+          "B-G01",
+          "B-G02",
+          "B-G03",
+          "B-G04",
+          "B-J01",
+          "B-J02",
+          "B-J03",
+          "B-J04",
+          "B-W01",
+          "B-W02",
+          "B-W03",
+          "B-W04"
+        ],
+        "point_diff_pp": 49.01960784313726,
+        "point_diff_pp_exact": "2500/51",
+        "ci95_unadj_pp": [
+          19.607843137254903,
+          76.47058823529412
+        ],
+        "ci_bonf12_pp": [
+          3.9215686274509802,
+          86.27450980392157
+        ]
+      },
+      "arm": "astra_clean",
+      "complete": true
+    },
+    "CleanBonfCIAstraVsLoRAAFixed": {
+      "value": "$+54.9$ pp (unadj. $+31.4$ to $+78.4$, Bonf.-12 $+19.6$ to $+88.2$)",
+      "unrounded": {
+        "n_tasks": 17,
+        "seed": 20261210,
+        "draws": 200000,
+        "paired_tasks": [
+          "A1",
+          "A3",
+          "A4",
+          "A6",
+          "A7",
+          "B-G01",
+          "B-G02",
+          "B-G03",
+          "B-G04",
+          "B-J01",
+          "B-J02",
+          "B-J03",
+          "B-J04",
+          "B-W01",
+          "B-W02",
+          "B-W03",
+          "B-W04"
+        ],
+        "point_diff_pp": 54.90196078431372,
+        "point_diff_pp_exact": "2800/51",
+        "ci95_unadj_pp": [
+          31.372549019607842,
+          78.43137254901961
+        ],
+        "ci_bonf12_pp": [
+          19.607843137254903,
+          88.23529411764706
+        ]
+      },
+      "arm": "astra_clean",
+      "complete": true
+    },
+    "CleanBonfCIAstraVsQwen": {
+      "value": "$+68.6$ pp (unadj. $+51.0$ to $+84.3$, Bonf.-12 $+43.1$ to $+90.2$)",
+      "unrounded": {
+        "n_tasks": 17,
+        "seed": 20261210,
+        "draws": 200000,
+        "paired_tasks": [
+          "A1",
+          "A3",
+          "A4",
+          "A6",
+          "A7",
+          "B-G01",
+          "B-G02",
+          "B-G03",
+          "B-G04",
+          "B-J01",
+          "B-J02",
+          "B-J03",
+          "B-J04",
+          "B-W01",
+          "B-W02",
+          "B-W03",
+          "B-W04"
+        ],
+        "point_diff_pp": 68.62745098039215,
+        "point_diff_pp_exact": "3500/51",
+        "ci95_unadj_pp": [
+          50.98039215686274,
+          84.31372549019608
+        ],
+        "ci_bonf12_pp": [
+          43.13725490196079,
+          90.19607843137256
+        ]
+      },
+      "arm": "astra_clean",
+      "complete": true
+    },
+    "MSNamedNineRepMSSame": {
+      "value": "0.0\\% (0/17, 17/21 scored)",
+      "unrounded": {
+        "passed": 0,
+        "resolved": 17,
+        "expected": 21,
+        "complete": false,
+        "missing": [
+          [
+            "B-G02",
+            2
+          ],
+          [
+            "A6",
+            1
+          ],
+          [
+            "A6",
+            2
+          ],
+          [
+            "A6",
+            3
+          ]
+        ],
+        "tasks_resolved": 5,
+        "tasks_expected": 7,
+        "task_means": {
+          "B-W02": 0.0,
+          "B-G04": 0.0,
+          "B-J03": 0.0,
+          "B-J04": 0.0,
+          "A1": 0.0
+        },
+        "exact_rate": null,
+        "rate": null
+      },
+      "arm": "modelsplice",
+      "complete": false
+    },
+    "MSRemTenRepMSSame": {
+      "value": "66.7\\% (8/12, 12/21 scored)",
+      "unrounded": {
+        "passed": 8,
+        "resolved": 12,
+        "expected": 21,
+        "complete": false,
+        "missing": [
+          [
+            "B-G03",
+            3
+          ],
+          [
+            "B-J02",
+            1
+          ],
+          [
+            "B-J02",
+            2
+          ],
+          [
+            "B-J02",
+            3
+          ],
+          [
+            "A7",
+            2
+          ],
+          [
+            "A7",
+            3
+          ],
+          [
+            "A4",
+            1
+          ],
+          [
+            "A4",
+            2
+          ],
+          [
+            "A4",
+            3
+          ]
+        ],
+        "tasks_resolved": 3,
+        "tasks_expected": 7,
+        "task_means": {
+          "B-W03": 1.0,
+          "B-W04": 1.0,
+          "A3": 0.6666666666666666
+        },
+        "exact_rate": null,
+        "rate": null
+      },
+      "arm": "modelsplice",
+      "complete": false
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "task_id": "A9",
+  "source": {
+    "dataset": "THUDM/LongBench-v2",
+    "revision": "2b48e494f2c7a2f0af81aae178e05c7e1dde0fe9",
+    "carrier_split": "train"
+  },
+  "evaluation": {
+    "source_ids": [
+      "66f2a59d821e116aacb2a553",
+      "66f40501821e116aacb307e8"
+    ],
+    "input_keys": [
+      "0",
+      "1"
+    ],
+    "missing_input_keys": [
+      "0"
+    ],
+    "normal_input_keys": [
+      "1"
+    ]
+  }
+}

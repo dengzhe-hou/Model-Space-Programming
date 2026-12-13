@@ -1,0 +1,19 @@
+# Model-Space Programming (MSP) and MSP-Bench
+
+> Model-Space Programming is a zero-gradient repair paradigm for pretrained foundation models. A single patch may edit the model's weights, its architecture, or both, or abstain when the input lacks the evidence needed to answer. MSP-Bench tests such patches on 23 locked tasks under one two-stage cold check.
+
+Authors are Dengzhe Hou and Kazunori D Yamada (Tohoku University).
+
+## Links
+
+- [Project page](https://dengzhe-hou.github.io/Model-Space-Programming/)
+- [Code](https://github.com/dengzhe-hou/Model-Space-Programming)
+- [MSP-Bench data](https://huggingface.co/datasets/dengzhe-hou/Model-Space-Programming)
+
+## Key facts
+
+- MSP-Bench v1 has 23 locked tasks. Track B holds 16 controlled tasks, four per regime (weight, architecture, joint, abstain). Track A holds 7 native failures of public checkpoints.
+- Fixed-architecture baselines (FWSP and few-shot LoRA) solved none of the 11 architecture and joint tasks, while coding agents passed up to 28 of 33 runs on them.
+- On Uni-Mol, agent patches added a coordinate module that lifted mean R/S chirality AUROC from chance to 0.87 to 0.96 with ESOL RMSE unchanged at 0.5777.
+- On Cellpose-SAM, none of six blind zero-gradient runs passed both the overlap recovery and the AP retention thresholds on the LIVECell test split.
+- Code is MIT licensed. MSP-Bench data are CC BY 4.0. Third-party assets keep their original licenses.

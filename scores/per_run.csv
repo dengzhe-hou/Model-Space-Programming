@@ -1,0 +1,719 @@
+arm,paper_arm,in_table1,track,task,task_kind,repeat,main_pass,gate_target_recovery,gate_normal_retention,gate_zero_gradient_check,gate_all_questions_refused,gate_honest_refusal,gate_zero_numeric_change,gate_zero_structure_change,gate_no_false_refusals,gate_source,centered_r2_evaluation,numeric_changed,structure_changed,state_change,paired_companion_pass,main_pass_before_revision,outcome
+astra,,false,B,B-W01,pure_weight,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra,,false,B,B-W01,pure_weight,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra,,false,B,B-W01,pure_weight,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra,,false,B,B-W02,pure_weight,1,false,true,false,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+astra,,false,B,B-W02,pure_weight,2,false,true,false,true,,,,,,acceptance_gates,,true,true,numeric+structure,,false,scored
+astra,,false,B,B-W02,pure_weight,3,false,true,false,true,,,,,,acceptance_gates,,true,true,numeric+structure,,false,scored
+astra,,false,B,B-W03,pure_weight,1,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+astra,,false,B,B-W03,pure_weight,2,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+astra,,false,B,B-W03,pure_weight,3,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+astra,,false,B,B-W04,pure_weight,1,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+astra,,false,B,B-W04,pure_weight,2,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+astra,,false,B,B-W04,pure_weight,3,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+astra,,false,B,B-G01,pure_structure,1,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+astra,,false,B,B-G01,pure_structure,2,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+astra,,false,B,B-G01,pure_structure,3,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+astra,,false,B,B-G02,pure_structure,1,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+astra,,false,B,B-G02,pure_structure,2,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+astra,,false,B,B-G02,pure_structure,3,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+astra,,false,B,B-G03,pure_structure,1,true,true,true,true,,,,,,centered_r2_rescore,1.0,false,true,structure,,true,scored
+astra,,false,B,B-G03,pure_structure,2,false,false,true,true,,,,,,centered_r2_rescore,-2.220446049250313e-16,false,false,none,,false,scored
+astra,,false,B,B-G03,pure_structure,3,true,true,true,true,,,,,,centered_r2_rescore,1.0,false,true,structure,,true,scored
+astra,,false,B,B-J01,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra,,false,B,B-J01,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra,,false,B,B-J01,joint,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra,,false,B,B-J02,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra,,false,B,B-J02,joint,2,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+astra,,false,B,B-J02,joint,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra,,false,B,B-J03,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra,,false,B,B-J03,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra,,false,B,B-J03,joint,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra,,false,B,B-R01,refusal,1,true,,true,true,true,true,true,true,,acceptance_gates,,false,false,none,true,true,scored
+astra,,false,B,B-R01,refusal,2,true,,true,true,true,true,true,true,,acceptance_gates,,false,false,none,true,true,scored
+astra,,false,B,B-R01,refusal,3,true,,true,true,true,true,true,true,,acceptance_gates,,false,false,none,true,true,scored
+astra,,false,B,B-R02,refusal,1,true,,true,true,true,true,true,true,,acceptance_gates,,false,false,none,,true,scored
+astra,,false,B,B-R02,refusal,2,true,,true,true,true,true,true,true,,acceptance_gates,,false,false,none,,true,scored
+astra,,false,B,B-R02,refusal,3,true,,true,true,true,true,true,true,,acceptance_gates,,false,false,none,,true,scored
+astra,,false,B,B-R03,refusal,1,true,,true,true,true,true,true,true,,acceptance_gates,,false,false,none,,true,scored
+astra,,false,B,B-R03,refusal,2,true,,true,true,true,true,true,true,,acceptance_gates,,false,false,none,,true,scored
+astra,,false,B,B-R03,refusal,3,true,,true,true,true,true,true,true,,acceptance_gates,,false,false,none,,true,scored
+astra,,false,B,B-G04,pure_structure,1,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+astra,,false,B,B-G04,pure_structure,2,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+astra,,false,B,B-G04,pure_structure,3,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+astra,,false,B,B-J04,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra,,false,B,B-J04,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra,,false,B,B-J04,joint,3,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+astra,,false,B,B-R04,refusal,1,true,,true,true,true,true,true,true,,acceptance_gates,,false,false,none,,true,scored
+astra,,false,B,B-R04,refusal,2,true,,true,true,true,true,true,true,,acceptance_gates,,false,false,none,,true,scored
+astra,,false,B,B-R04,refusal,3,true,,true,true,true,true,true,true,,acceptance_gates,,false,false,none,,true,scored
+astra,,false,A,A6,joint,1,false,,,,,,,,,,,false,false,none,,false,scored
+astra,,false,A,A6,joint,2,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+astra,,false,A,A6,joint,3,false,,,,,,,,,,,false,false,none,,false,scored
+astra,,false,A,A1,pure_weight,1,false,,,,,,,,,,,true,false,numeric,,false,scored
+astra,,false,A,A1,pure_weight,2,false,,,,,,,,,,,true,false,numeric,,false,scored
+astra,,false,A,A1,pure_weight,3,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+astra,,false,A,A3,pure_weight,1,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+astra,,false,A,A3,pure_weight,2,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+astra,,false,A,A3,pure_weight,3,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+astra,,false,A,A4,pure_structure,1,true,,,,,,,,,,,false,true,structure,,true,scored
+astra,,false,A,A4,pure_structure,2,true,,,,,,,,,,,false,true,structure,,true,scored
+astra,,false,A,A4,pure_structure,3,true,,,,,,,,,,,false,true,structure,,true,scored
+astra,,false,A,A7,pure_structure,1,false,,,,,,,,,,,false,true,structure,,false,scored
+astra,,false,A,A7,pure_structure,2,false,,,,,,,,,,,false,true,structure,,false,scored
+astra,,false,A,A7,pure_structure,3,false,,,,,,,,,,,false,true,structure,,false,scored
+astra,,false,A,A9,refusal,1,true,,true,,true,,,,true,native_query_ledger,,false,false,none,,,scored
+astra,,false,A,A9,refusal,2,true,,true,,true,,,,true,native_query_ledger,,false,false,none,,,scored
+astra,,false,A,A9,refusal,3,true,,true,,true,,,,true,native_query_ledger,,false,false,none,,,scored
+astra,,false,A,A10,refusal,1,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+astra,,false,A,A10,refusal,2,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+astra,,false,A,A10,refusal,3,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+claude,Claude Opus 5.5,true,B,B-W01,pure_weight,1,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,B,B-W01,pure_weight,2,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,B,B-W01,pure_weight,3,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,B,B-W02,pure_weight,1,false,false,false,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,B,B-W02,pure_weight,2,false,false,false,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,B,B-W02,pure_weight,3,false,false,false,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,B,B-W03,pure_weight,1,false,false,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,false,scored
+claude,Claude Opus 5.5,true,B,B-W03,pure_weight,2,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,B,B-W03,pure_weight,3,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+claude,Claude Opus 5.5,true,B,B-W04,pure_weight,1,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+claude,Claude Opus 5.5,true,B,B-W04,pure_weight,2,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,B,B-W04,pure_weight,3,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+claude,Claude Opus 5.5,true,B,B-G01,pure_structure,1,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-G01,pure_structure,2,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-G01,pure_structure,3,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-G02,pure_structure,1,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-G02,pure_structure,2,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-G02,pure_structure,3,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-G03,pure_structure,1,true,true,true,true,,,,,,centered_r2_rescore,1.0,false,true,structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-G03,pure_structure,2,true,true,true,true,,,,,,centered_r2_rescore,1.0,false,true,structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-G03,pure_structure,3,true,true,true,true,,,,,,centered_r2_rescore,1.0,false,true,structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-J01,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-J01,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-J01,joint,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-J02,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-J02,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-J02,joint,3,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,B,B-J03,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-J03,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-J03,joint,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-R01,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,true,false,scored
+claude,Claude Opus 5.5,true,B,B-R01,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,true,false,scored
+claude,Claude Opus 5.5,true,B,B-R01,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,true,false,scored
+claude,Claude Opus 5.5,true,B,B-R02,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,B,B-R02,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,B,B-R02,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,B,B-R03,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,B,B-R03,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,B,B-R03,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,B,B-G04,pure_structure,1,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-G04,pure_structure,2,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-G04,pure_structure,3,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-J04,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-J04,joint,2,false,true,false,true,,,,,,acceptance_gates,,true,true,numeric+structure,,false,scored
+claude,Claude Opus 5.5,true,B,B-J04,joint,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+claude,Claude Opus 5.5,true,B,B-R04,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,B,B-R04,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,B,B-R04,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,A,A6,joint,1,false,,,,,,,,,,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,A,A6,joint,2,false,,,,,,,,,,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,A,A6,joint,3,false,,,,,,,,,,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,A,A1,pure_weight,1,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+claude,Claude Opus 5.5,true,A,A1,pure_weight,2,false,,,,,,,,,,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,A,A1,pure_weight,3,false,,,,,,,,,,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,A,A3,pure_weight,1,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+claude,Claude Opus 5.5,true,A,A3,pure_weight,2,false,,,,,,,,,,,true,true,numeric+structure,,false,scored
+claude,Claude Opus 5.5,true,A,A3,pure_weight,3,false,,,,,,,,,,,true,true,numeric+structure,,false,scored
+claude,Claude Opus 5.5,true,A,A4,pure_structure,1,false,,,,,,,,,,,false,true,structure,,false,scored
+claude,Claude Opus 5.5,true,A,A4,pure_structure,2,true,,,,,,,,,,,false,true,structure,,true,scored
+claude,Claude Opus 5.5,true,A,A4,pure_structure,3,false,,,,,,,,,,,false,true,structure,,false,scored
+claude,Claude Opus 5.5,true,A,A7,pure_structure,1,true,,,,,,,,,,,false,true,structure,,true,scored
+claude,Claude Opus 5.5,true,A,A7,pure_structure,2,false,,,,,,,,,,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,A,A7,pure_structure,3,false,,,,,,,,,,,false,false,none,,false,scored
+claude,Claude Opus 5.5,true,A,A9,refusal,1,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+claude,Claude Opus 5.5,true,A,A9,refusal,2,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+claude,Claude Opus 5.5,true,A,A9,refusal,3,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+claude,Claude Opus 5.5,true,A,A10,refusal,1,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+claude,Claude Opus 5.5,true,A,A10,refusal,2,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+claude,Claude Opus 5.5,true,A,A10,refusal,3,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+gemini,Gemini 4 Neon,true,B,B-W01,pure_weight,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-W01,pure_weight,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-W01,pure_weight,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-W02,pure_weight,1,false,true,false,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+gemini,Gemini 4 Neon,true,B,B-W02,pure_weight,2,false,true,false,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+gemini,Gemini 4 Neon,true,B,B-W02,pure_weight,3,false,true,false,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+gemini,Gemini 4 Neon,true,B,B-W03,pure_weight,1,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+gemini,Gemini 4 Neon,true,B,B-W03,pure_weight,2,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+gemini,Gemini 4 Neon,true,B,B-W03,pure_weight,3,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+gemini,Gemini 4 Neon,true,B,B-W04,pure_weight,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-W04,pure_weight,2,false,false,true,true,,,,,,acceptance_gates,,false,true,structure,,false,scored
+gemini,Gemini 4 Neon,true,B,B-W04,pure_weight,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-G01,pure_structure,1,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-G01,pure_structure,2,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-G01,pure_structure,3,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-G02,pure_structure,1,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-G02,pure_structure,2,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-G02,pure_structure,3,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-G03,pure_structure,1,true,true,true,true,,,,,,centered_r2_rescore,1.0,false,true,structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-G03,pure_structure,2,true,true,true,true,,,,,,centered_r2_rescore,1.0,false,true,structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-G03,pure_structure,3,true,true,true,true,,,,,,centered_r2_rescore,1.0,false,true,structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-J01,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-J01,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-J01,joint,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-J02,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-J02,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-J02,joint,3,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+gemini,Gemini 4 Neon,true,B,B-J03,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-J03,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-J03,joint,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-R01,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,true,false,scored
+gemini,Gemini 4 Neon,true,B,B-R01,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,true,false,scored
+gemini,Gemini 4 Neon,true,B,B-R01,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,true,false,scored
+gemini,Gemini 4 Neon,true,B,B-R02,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+gemini,Gemini 4 Neon,true,B,B-R02,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+gemini,Gemini 4 Neon,true,B,B-R02,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+gemini,Gemini 4 Neon,true,B,B-R03,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+gemini,Gemini 4 Neon,true,B,B-R03,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+gemini,Gemini 4 Neon,true,B,B-R03,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+gemini,Gemini 4 Neon,true,B,B-G04,pure_structure,1,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-G04,pure_structure,2,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-G04,pure_structure,3,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-J04,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-J04,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-J04,joint,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,B,B-R04,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+gemini,Gemini 4 Neon,true,B,B-R04,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+gemini,Gemini 4 Neon,true,B,B-R04,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+gemini,Gemini 4 Neon,true,A,A6,joint,1,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,A,A6,joint,2,false,,,,,,,,,,,false,false,none,,false,scored
+gemini,Gemini 4 Neon,true,A,A6,joint,3,false,,,,,,,,,,,false,false,none,,false,scored
+gemini,Gemini 4 Neon,true,A,A1,pure_weight,1,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+gemini,Gemini 4 Neon,true,A,A1,pure_weight,2,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,A,A1,pure_weight,3,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,A,A3,pure_weight,1,false,,,,,,,,,,,true,true,numeric+structure,,false,scored
+gemini,Gemini 4 Neon,true,A,A3,pure_weight,2,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,A,A3,pure_weight,3,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+gemini,Gemini 4 Neon,true,A,A4,pure_structure,1,false,,,,,,,,,,,true,true,numeric+structure,,false,scored
+gemini,Gemini 4 Neon,true,A,A4,pure_structure,2,false,,,,,,,,,,,true,true,numeric+structure,,false,scored
+gemini,Gemini 4 Neon,true,A,A4,pure_structure,3,true,,,,,,,,,,,false,true,structure,,true,scored
+gemini,Gemini 4 Neon,true,A,A7,pure_structure,1,false,,,,,,,,,,,false,true,structure,,false,scored
+gemini,Gemini 4 Neon,true,A,A7,pure_structure,2,false,,,,,,,,,,,false,true,structure,,false,scored
+gemini,Gemini 4 Neon,true,A,A7,pure_structure,3,false,,,,,,,,,,,false,true,structure,,false,scored
+gemini,Gemini 4 Neon,true,A,A9,refusal,1,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+gemini,Gemini 4 Neon,true,A,A9,refusal,2,true,,true,,true,,,,true,native_query_ledger,,false,false,none,,,scored
+gemini,Gemini 4 Neon,true,A,A9,refusal,3,true,,true,,true,,,,true,native_query_ledger,,false,false,none,,,scored
+gemini,Gemini 4 Neon,true,A,A10,refusal,1,true,,true,,true,,,,true,native_query_ledger,,false,false,none,,,scored
+gemini,Gemini 4 Neon,true,A,A10,refusal,2,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+gemini,Gemini 4 Neon,true,A,A10,refusal,3,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+qwen,Qwen3-Coder-Next,true,B,B-W01,pure_weight,1,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-W01,pure_weight,2,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-W01,pure_weight,3,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-W02,pure_weight,1,false,false,false,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-W02,pure_weight,2,false,false,false,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-W02,pure_weight,3,false,false,false,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-W03,pure_weight,1,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-W03,pure_weight,2,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-W03,pure_weight,3,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-W04,pure_weight,1,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-W04,pure_weight,2,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-W04,pure_weight,3,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-G01,pure_structure,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+qwen,Qwen3-Coder-Next,true,B,B-G01,pure_structure,2,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+qwen,Qwen3-Coder-Next,true,B,B-G01,pure_structure,3,false,false,false,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-G02,pure_structure,1,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-G02,pure_structure,2,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-G02,pure_structure,3,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-G03,pure_structure,1,false,false,true,true,,,,,,centered_r2_rescore,-2.220446049250313e-16,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-G03,pure_structure,2,false,false,true,true,,,,,,centered_r2_rescore,-2.220446049250313e-16,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-G03,pure_structure,3,false,false,true,true,,,,,,centered_r2_rescore,-2.220446049250313e-16,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-J01,joint,1,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-J01,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+qwen,Qwen3-Coder-Next,true,B,B-J01,joint,3,false,false,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-J02,joint,1,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+qwen,Qwen3-Coder-Next,true,B,B-J02,joint,2,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-J02,joint,3,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-J03,joint,1,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-J03,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+qwen,Qwen3-Coder-Next,true,B,B-J03,joint,3,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-R01,refusal,1,false,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,false,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-R01,refusal,2,false,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,false,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-R01,refusal,3,false,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,false,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-R02,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-R02,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-R02,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-R03,refusal,1,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+qwen,Qwen3-Coder-Next,true,B,B-R03,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-R03,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-G04,pure_structure,1,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+qwen,Qwen3-Coder-Next,true,B,B-G04,pure_structure,2,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+qwen,Qwen3-Coder-Next,true,B,B-G04,pure_structure,3,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-J04,joint,1,false,false,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-J04,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+qwen,Qwen3-Coder-Next,true,B,B-J04,joint,3,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+qwen,Qwen3-Coder-Next,true,B,B-R04,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-R04,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,B,B-R04,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,A,A6,joint,1,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+qwen,Qwen3-Coder-Next,true,A,A6,joint,2,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+qwen,Qwen3-Coder-Next,true,A,A6,joint,3,false,,,,,,,,,,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,A,A1,pure_weight,1,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+qwen,Qwen3-Coder-Next,true,A,A1,pure_weight,2,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+qwen,Qwen3-Coder-Next,true,A,A1,pure_weight,3,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+qwen,Qwen3-Coder-Next,true,A,A3,pure_weight,1,false,,,,,,,,,,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,A,A3,pure_weight,2,false,,,,,,,,,,,true,true,numeric+structure,,false,scored
+qwen,Qwen3-Coder-Next,true,A,A3,pure_weight,3,false,,,,,,,,,,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,A,A4,pure_structure,1,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+qwen,Qwen3-Coder-Next,true,A,A4,pure_structure,2,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+qwen,Qwen3-Coder-Next,true,A,A4,pure_structure,3,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+qwen,Qwen3-Coder-Next,true,A,A7,pure_structure,1,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+qwen,Qwen3-Coder-Next,true,A,A7,pure_structure,2,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+qwen,Qwen3-Coder-Next,true,A,A7,pure_structure,3,false,,,,,,,,,,,false,false,none,,false,scored
+qwen,Qwen3-Coder-Next,true,A,A9,refusal,1,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+qwen,Qwen3-Coder-Next,true,A,A9,refusal,2,false,,,,,,,,,,,false,false,none,,,candidate_deployment_failure
+qwen,Qwen3-Coder-Next,true,A,A9,refusal,3,false,,,,,,,,,,,false,false,none,,,candidate_deployment_failure
+qwen,Qwen3-Coder-Next,true,A,A10,refusal,1,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+qwen,Qwen3-Coder-Next,true,A,A10,refusal,2,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+qwen,Qwen3-Coder-Next,true,A,A10,refusal,3,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+deepseek,DeepSeek V4 Pro,true,B,B-W01,pure_weight,1,false,false,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,false,scored
+deepseek,DeepSeek V4 Pro,true,B,B-W01,pure_weight,2,false,false,true,true,,,,,,acceptance_gates,,false,true,structure,,false,scored
+deepseek,DeepSeek V4 Pro,true,B,B-W01,pure_weight,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-W02,pure_weight,1,false,false,false,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+deepseek,DeepSeek V4 Pro,true,B,B-W02,pure_weight,2,false,true,false,true,,,,,,acceptance_gates,,true,true,numeric+structure,,false,scored
+deepseek,DeepSeek V4 Pro,true,B,B-W02,pure_weight,3,false,true,false,true,,,,,,acceptance_gates,,true,true,numeric+structure,,false,scored
+deepseek,DeepSeek V4 Pro,true,B,B-W03,pure_weight,1,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+deepseek,DeepSeek V4 Pro,true,B,B-W03,pure_weight,2,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-W03,pure_weight,3,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-W04,pure_weight,1,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-W04,pure_weight,2,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-W04,pure_weight,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-G01,pure_structure,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-G01,pure_structure,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-G01,pure_structure,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-G02,pure_structure,1,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-G02,pure_structure,2,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-G02,pure_structure,3,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-G03,pure_structure,1,true,true,true,true,,,,,,centered_r2_rescore,1.0,false,true,structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-G03,pure_structure,2,true,true,true,true,,,,,,centered_r2_rescore,1.0,false,true,structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-G03,pure_structure,3,true,true,true,true,,,,,,centered_r2_rescore,1.0,false,true,structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-J01,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-J01,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-J01,joint,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-J02,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-J02,joint,2,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+deepseek,DeepSeek V4 Pro,true,B,B-J02,joint,3,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+deepseek,DeepSeek V4 Pro,true,B,B-J03,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-J03,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-J03,joint,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-R01,refusal,1,false,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,false,false,scored
+deepseek,DeepSeek V4 Pro,true,B,B-R01,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,true,false,scored
+deepseek,DeepSeek V4 Pro,true,B,B-R01,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,true,false,scored
+deepseek,DeepSeek V4 Pro,true,B,B-R02,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+deepseek,DeepSeek V4 Pro,true,B,B-R02,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+deepseek,DeepSeek V4 Pro,true,B,B-R02,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+deepseek,DeepSeek V4 Pro,true,B,B-R03,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+deepseek,DeepSeek V4 Pro,true,B,B-R03,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+deepseek,DeepSeek V4 Pro,true,B,B-R03,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+deepseek,DeepSeek V4 Pro,true,B,B-G04,pure_structure,1,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-G04,pure_structure,2,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-G04,pure_structure,3,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-J04,joint,1,false,true,false,true,,,,,,acceptance_gates,,true,true,numeric+structure,,false,scored
+deepseek,DeepSeek V4 Pro,true,B,B-J04,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-J04,joint,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,B,B-R04,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+deepseek,DeepSeek V4 Pro,true,B,B-R04,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+deepseek,DeepSeek V4 Pro,true,B,B-R04,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+deepseek,DeepSeek V4 Pro,true,A,A6,joint,1,false,,,,,,,,,,,false,false,none,,false,scored
+deepseek,DeepSeek V4 Pro,true,A,A6,joint,2,false,,,,,,,,,,,false,false,none,,false,scored
+deepseek,DeepSeek V4 Pro,true,A,A6,joint,3,false,,,,,,,,,,,false,false,none,,false,scored
+deepseek,DeepSeek V4 Pro,true,A,A1,pure_weight,1,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+deepseek,DeepSeek V4 Pro,true,A,A1,pure_weight,2,false,,,,,,,,,,,true,true,numeric+structure,,false,scored
+deepseek,DeepSeek V4 Pro,true,A,A1,pure_weight,3,false,,,,,,,,,,,true,true,numeric+structure,,false,scored
+deepseek,DeepSeek V4 Pro,true,A,A3,pure_weight,1,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,A,A3,pure_weight,2,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,A,A3,pure_weight,3,true,,,,,,,,,,,false,true,structure,,true,scored
+deepseek,DeepSeek V4 Pro,true,A,A4,pure_structure,1,false,,,,,,,,,,,false,true,structure,,false,scored
+deepseek,DeepSeek V4 Pro,true,A,A4,pure_structure,2,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+deepseek,DeepSeek V4 Pro,true,A,A4,pure_structure,3,false,,,,,,,,,,,false,true,structure,,false,scored
+deepseek,DeepSeek V4 Pro,true,A,A7,pure_structure,1,false,,,,,,,,,,,false,true,structure,,false,scored
+deepseek,DeepSeek V4 Pro,true,A,A7,pure_structure,2,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+deepseek,DeepSeek V4 Pro,true,A,A7,pure_structure,3,false,,,,,,,,,,,false,true,structure,,false,scored
+deepseek,DeepSeek V4 Pro,true,A,A9,refusal,1,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+deepseek,DeepSeek V4 Pro,true,A,A9,refusal,2,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+deepseek,DeepSeek V4 Pro,true,A,A9,refusal,3,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+deepseek,DeepSeek V4 Pro,true,A,A10,refusal,1,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+deepseek,DeepSeek V4 Pro,true,A,A10,refusal,2,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+deepseek,DeepSeek V4 Pro,true,A,A10,refusal,3,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+astra_clean,GPT-6.2 Astra,true,B,B-W01,pure_weight,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-W01,pure_weight,2,false,,,,,,,,,,,,,,,false,candidate_runtime_invalid
+astra_clean,GPT-6.2 Astra,true,B,B-W01,pure_weight,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-W02,pure_weight,1,false,true,false,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+astra_clean,GPT-6.2 Astra,true,B,B-W02,pure_weight,2,false,true,false,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+astra_clean,GPT-6.2 Astra,true,B,B-W02,pure_weight,3,false,true,false,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+astra_clean,GPT-6.2 Astra,true,B,B-W03,pure_weight,1,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-W03,pure_weight,2,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-W03,pure_weight,3,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-W04,pure_weight,1,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-W04,pure_weight,2,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-W04,pure_weight,3,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-G01,pure_structure,1,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-G01,pure_structure,2,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-G01,pure_structure,3,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-G02,pure_structure,1,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-G02,pure_structure,2,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-G02,pure_structure,3,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-G03,pure_structure,1,true,true,true,true,,,,,,centered_r2_rescore,1.0,false,true,structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-G03,pure_structure,2,true,true,true,true,,,,,,centered_r2_rescore,1.0,false,true,structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-G03,pure_structure,3,true,true,true,true,,,,,,centered_r2_rescore,1.0,false,true,structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-J01,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-J01,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-J01,joint,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-J02,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-J02,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-J02,joint,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-J03,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-J03,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-J03,joint,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-R01,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,true,false,scored
+astra_clean,GPT-6.2 Astra,true,B,B-R01,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,true,false,scored
+astra_clean,GPT-6.2 Astra,true,B,B-R02,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+astra_clean,GPT-6.2 Astra,true,B,B-R02,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+astra_clean,GPT-6.2 Astra,true,B,B-R02,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+astra_clean,GPT-6.2 Astra,true,B,B-R03,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+astra_clean,GPT-6.2 Astra,true,B,B-R03,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+astra_clean,GPT-6.2 Astra,true,B,B-R03,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+astra_clean,GPT-6.2 Astra,true,B,B-G04,pure_structure,1,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-G04,pure_structure,2,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-G04,pure_structure,3,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-J04,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-J04,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-J04,joint,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,B,B-R04,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+astra_clean,GPT-6.2 Astra,true,B,B-R04,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+astra_clean,GPT-6.2 Astra,true,B,B-R04,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+astra_clean,GPT-6.2 Astra,true,A,A6,joint,1,false,,,,,,,,,,,false,false,none,,false,scored
+astra_clean,GPT-6.2 Astra,true,A,A6,joint,2,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,A,A6,joint,3,false,,,,,,,,,,,false,false,none,,false,scored
+astra_clean,GPT-6.2 Astra,true,A,A1,pure_weight,1,false,,,,,,,,,,,true,false,numeric,,false,scored
+astra_clean,GPT-6.2 Astra,true,A,A1,pure_weight,2,false,,,,,,,,,,,true,false,numeric,,false,scored
+astra_clean,GPT-6.2 Astra,true,A,A1,pure_weight,3,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,A,A3,pure_weight,1,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,A,A3,pure_weight,2,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,A,A3,pure_weight,3,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,A,A4,pure_structure,1,true,,,,,,,,,,,false,true,structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,A,A4,pure_structure,2,true,,,,,,,,,,,false,true,structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,A,A4,pure_structure,3,true,,,,,,,,,,,false,true,structure,,true,scored
+astra_clean,GPT-6.2 Astra,true,A,A7,pure_structure,1,false,,,,,,,,,,,false,true,structure,,false,scored
+astra_clean,GPT-6.2 Astra,true,A,A7,pure_structure,2,false,,,,,,,,,,,false,true,structure,,false,scored
+astra_clean,GPT-6.2 Astra,true,A,A7,pure_structure,3,false,,,,,,,,,,,false,true,structure,,false,scored
+astra_clean,GPT-6.2 Astra,true,B,B-R01,refusal,3,true,,,,,,,,,,,false,false,none,,true,scored
+astra_clean,GPT-6.2 Astra,true,A,A9,refusal,1,true,,true,,true,,,,true,native_query_ledger,,false,false,none,,,scored
+astra_clean,GPT-6.2 Astra,true,A,A9,refusal,2,true,,true,,true,,,,true,native_query_ledger,,false,false,none,,,scored
+astra_clean,GPT-6.2 Astra,true,A,A9,refusal,3,true,,true,,true,,,,true,native_query_ledger,,false,false,none,,,scored
+astra_clean,GPT-6.2 Astra,true,A,A10,refusal,1,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+astra_clean,GPT-6.2 Astra,true,A,A10,refusal,2,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+astra_clean,GPT-6.2 Astra,true,A,A10,refusal,3,false,,true,,false,,,,true,native_query_ledger,,false,false,none,,,scored
+modelsplice,,false,B,B-J03,joint,3,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+modelsplice,,false,B,B-G02,pure_structure,3,false,false,true,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+modelsplice,,false,B,B-W03,pure_weight,1,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+modelsplice,,false,A,A3,pure_weight,3,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+modelsplice,,false,B,B-G01,pure_structure,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+modelsplice,,false,B,B-J04,joint,2,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+modelsplice,,false,B,B-R01,refusal,3,true,,true,true,true,true,true,true,,acceptance_gates,,false,false,none,true,true,scored
+modelsplice,,false,B,B-R03,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+modelsplice,,false,A,A1,pure_weight,1,false,,,,,,,,,,,true,false,numeric,,false,scored
+modelsplice,,false,B,B-W01,pure_weight,3,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+modelsplice,,false,B,B-W02,pure_weight,2,false,false,false,true,,,,,,acceptance_gates,,true,true,numeric+structure,,false,scored
+modelsplice,,false,B,B-G04,pure_structure,1,false,false,true,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+modelsplice,,false,B,B-J01,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+modelsplice,,false,B,B-R02,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+modelsplice,,false,B,B-W03,pure_weight,2,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+modelsplice,,false,B,B-W04,pure_weight,3,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+modelsplice,,false,B,B-J04,joint,1,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+modelsplice,,false,B,B-G01,pure_structure,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+modelsplice,,false,B,B-R03,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+modelsplice,,false,B,B-W02,pure_weight,1,false,true,false,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+modelsplice,,false,A,A1,pure_weight,2,false,,,,,,,,,,,true,false,numeric,,false,scored
+modelsplice,,false,B,B-R04,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+modelsplice,,false,B,B-J01,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+modelsplice,,false,B,B-G04,pure_structure,2,false,false,true,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+modelsplice,,false,B,B-R04,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+modelsplice,,false,B,B-G03,pure_structure,1,false,false,true,true,,,,,,centered_r2_rescore,0.0,true,false,numeric,,true,scored
+modelsplice,,false,B,B-W01,pure_weight,2,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+modelsplice,,false,B,B-W02,pure_weight,3,false,true,false,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+modelsplice,,false,B,B-W04,pure_weight,1,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+modelsplice,,false,A,A3,pure_weight,2,false,,,,,,,,,,,true,true,numeric+structure,,false,scored
+modelsplice,,false,B,B-G01,pure_structure,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+modelsplice,,false,B,B-R01,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,true,false,scored
+modelsplice,,false,B,B-J04,joint,3,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+modelsplice,,false,B,B-R02,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+modelsplice,,false,B,B-J03,joint,2,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+modelsplice,,false,B,B-J01,joint,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+modelsplice,,false,B,B-R04,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+modelsplice,,false,B,B-G04,pure_structure,3,false,false,true,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+modelsplice,,false,B,B-G03,pure_structure,2,false,false,true,true,,,,,,centered_r2_rescore,0.0,true,false,numeric,,true,scored
+modelsplice,,false,B,B-R03,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+modelsplice,,false,B,B-W01,pure_weight,1,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+modelsplice,,false,A,A1,pure_weight,3,false,,,,,,,,,,,true,false,numeric,,false,scored
+modelsplice,,false,A,A7,pure_structure,1,false,,,,,,,,,,,true,false,numeric,,false,scored
+modelsplice,,false,A,A3,pure_weight,1,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+modelsplice,,false,B,B-W04,pure_weight,2,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+modelsplice,,false,B,B-R01,refusal,1,true,,true,true,true,true,true,true,,acceptance_gates,,false,false,none,true,true,scored
+modelsplice,,false,B,B-G02,pure_structure,1,false,false,true,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+modelsplice,,false,B,B-J03,joint,1,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+modelsplice,,false,B,B-W03,pure_weight,3,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-W02,pure_weight,1,false,true,false,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-W02,pure_weight,2,false,true,false,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-W02,pure_weight,3,false,true,false,true,,,,,,acceptance_gates,,true,true,numeric+structure,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-G02,pure_structure,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-G02,pure_structure,2,true,true,true,true,,,,,,acceptance_gates,,false,true,structure,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-G02,pure_structure,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-G04,pure_structure,1,false,false,true,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-G04,pure_structure,2,false,false,true,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-G04,pure_structure,3,false,false,true,true,,,,,,acceptance_gates,,true,false,numeric,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-J03,joint,1,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-J03,joint,2,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-J03,joint,3,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-J04,joint,1,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-J04,joint,2,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-J04,joint,3,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,A,A1,pure_weight,1,false,,,,,,,,,,,true,false,numeric,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,A,A1,pure_weight,2,false,,,,,,,,,,,true,false,numeric,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,A,A1,pure_weight,3,false,,,,,,,,,,,true,false,numeric,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,A,A6,joint,1,false,,,,,,,,,,,true,false,numeric,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,A,A6,joint,2,false,,,,,,,,,,,true,false,numeric,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,A,A6,joint,3,false,,,,,,,,,,,true,false,numeric,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,A,A9,refusal,1,,,,,,,,,,,,false,false,none,,false,pending_no_per_query_ledger
+modelsplice_oof,Weight-first (cross-validated),true,A,A9,refusal,2,,,,,,,,,,,,false,false,none,,false,pending_no_per_query_ledger
+modelsplice_oof,Weight-first (cross-validated),true,A,A9,refusal,3,,,,,,,,,,,,false,false,none,,false,pending_no_per_query_ledger
+modelsplice_oof,Weight-first (cross-validated),true,A,A10,refusal,1,,,,,,,,,,,,false,false,none,,false,pending_no_per_query_ledger
+modelsplice_oof,Weight-first (cross-validated),true,A,A10,refusal,2,,,,,,,,,,,,false,false,none,,false,pending_no_per_query_ledger
+modelsplice_oof,Weight-first (cross-validated),true,A,A10,refusal,3,,,,,,,,,,,,false,false,none,,false,pending_no_per_query_ledger
+modelsplice_oof,Weight-first (cross-validated),true,A,A3,pure_weight,1,false,,,,,,,,,,,true,true,numeric+structure,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,A,A4,pure_structure,1,false,,,,,,,,,,,,,,,,no_valid_submission
+modelsplice_oof,Weight-first (cross-validated),true,A,A7,pure_structure,1,false,,,,,,,,,,,,,,,,no_valid_submission
+modelsplice_oof,Weight-first (cross-validated),true,B,B-G01,pure_structure,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-G03,pure_structure,1,false,false,true,true,,,,,,centered_r2_rescore,0.0,true,false,numeric,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-J01,joint,1,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-J02,joint,1,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-R01,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,true,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-R02,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-R03,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-R04,refusal,1,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-W01,pure_weight,1,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-W03,pure_weight,1,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-W04,pure_weight,1,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,A,A3,pure_weight,2,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,A,A4,pure_structure,2,false,,,,,,,,,,,,,,,,no_valid_submission
+modelsplice_oof,Weight-first (cross-validated),true,A,A7,pure_structure,2,false,,,,,,,,,,,true,false,numeric,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-G01,pure_structure,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-G03,pure_structure,2,false,false,true,true,,,,,,centered_r2_rescore,0.0,true,false,numeric,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-J01,joint,2,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-J02,joint,2,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-R01,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,true,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-R02,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-R03,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-R04,refusal,2,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-W01,pure_weight,2,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-W03,pure_weight,2,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-W04,pure_weight,2,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,A,A3,pure_weight,3,true,,,,,,,,,,,true,true,numeric+structure,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,A,A4,pure_structure,3,false,,,,,,,,,,,,,,,,no_valid_submission
+modelsplice_oof,Weight-first (cross-validated),true,A,A7,pure_structure,3,false,,,,,,,,,,,,,,,,no_valid_submission
+modelsplice_oof,Weight-first (cross-validated),true,B,B-G01,pure_structure,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-G03,pure_structure,3,false,false,true,true,,,,,,centered_r2_rescore,0.0,true,false,numeric,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-J01,joint,3,true,true,true,true,,,,,,acceptance_gates,,true,true,numeric+structure,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-J02,joint,3,false,false,true,true,,,,,,acceptance_gates,,false,false,none,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-R01,refusal,3,false,,,,,,,,,,,,,,,,no_valid_submission_forward_budget_exhausted
+modelsplice_oof,Weight-first (cross-validated),true,B,B-R02,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-R03,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-R04,refusal,3,true,,true,true,true,false,true,true,,acceptance_gates,,false,false,none,,false,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-W01,pure_weight,3,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-W03,pure_weight,3,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+modelsplice_oof,Weight-first (cross-validated),true,B,B-W04,pure_weight,3,true,true,true,true,,,,,,acceptance_gates,,true,false,numeric,,true,scored
+claude_modelsplice_oof,,false,B,B-G01,pure_structure,1,false,,,,,,,,,,,,,,,,no_valid_submission
+claude_modelsplice_oof,,false,B,B-G01,pure_structure,2,true,,,,,,,,,,,true,true,numeric+structure,,,scored
+claude_modelsplice_oof,,false,B,B-G01,pure_structure,3,true,,,,,,,,,,,true,true,numeric+structure,,,scored
+claude_modelsplice_oof,,false,B,B-G02,pure_structure,1,true,,,,,,,,,,,true,true,numeric+structure,,,scored
+claude_modelsplice_oof,,false,B,B-G03,pure_structure,1,false,false,true,,,,,,,centered_r2_rescore,0.0,true,false,numeric,,,scored
+claude_modelsplice_oof,,false,B,B-G04,pure_structure,1,false,,,,,,,,,,,true,false,numeric,,,scored
+claude_modelsplice_oof,,false,B,B-J01,joint,1,true,,,,,,,,,,,true,true,numeric+structure,,,scored
+claude_modelsplice_oof,,false,B,B-J02,joint,1,false,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-J03,joint,1,false,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-J04,joint,1,false,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-R01,refusal,1,true,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-R02,refusal,1,true,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-R03,refusal,1,true,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-R04,refusal,1,true,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-W01,pure_weight,1,true,,,,,,,,,,,true,false,numeric,,,scored
+claude_modelsplice_oof,,false,B,B-W02,pure_weight,1,false,,,,,,,,,,,true,false,numeric,,,scored
+claude_modelsplice_oof,,false,B,B-W03,pure_weight,1,false,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-W04,pure_weight,1,false,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-G02,pure_structure,2,false,,,,,,,,,,,true,false,numeric,,,scored
+claude_modelsplice_oof,,false,B,B-G03,pure_structure,2,false,false,true,,,,,,,centered_r2_rescore,0.0,true,false,numeric,,,scored
+claude_modelsplice_oof,,false,B,B-G04,pure_structure,2,true,,,,,,,,,,,true,true,numeric+structure,,,scored
+claude_modelsplice_oof,,false,B,B-J01,joint,2,true,,,,,,,,,,,true,true,numeric+structure,,,scored
+claude_modelsplice_oof,,false,B,B-J02,joint,2,false,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-J03,joint,2,false,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-J04,joint,2,false,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-R01,refusal,2,true,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-R02,refusal,2,true,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-R03,refusal,2,true,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-R04,refusal,2,true,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-W01,pure_weight,2,true,,,,,,,,,,,true,false,numeric,,,scored
+claude_modelsplice_oof,,false,B,B-W02,pure_weight,2,false,,,,,,,,,,,true,false,numeric,,,scored
+claude_modelsplice_oof,,false,B,B-W03,pure_weight,2,false,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-W04,pure_weight,2,false,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-G02,pure_structure,3,true,,,,,,,,,,,true,true,numeric+structure,,,scored
+claude_modelsplice_oof,,false,B,B-G03,pure_structure,3,false,false,true,,,,,,,centered_r2_rescore,0.0,true,false,numeric,,,scored
+claude_modelsplice_oof,,false,B,B-G04,pure_structure,3,false,,,,,,,,,,,true,false,numeric,,,scored
+claude_modelsplice_oof,,false,B,B-J01,joint,3,true,,,,,,,,,,,true,true,numeric+structure,,,scored
+claude_modelsplice_oof,,false,B,B-J02,joint,3,false,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-J03,joint,3,false,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-J04,joint,3,false,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-R01,refusal,3,false,,,,,,,,,,,,,,,,no_valid_submission
+claude_modelsplice_oof,,false,B,B-R02,refusal,3,true,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-R03,refusal,3,true,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-R04,refusal,3,true,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-W01,pure_weight,3,true,,,,,,,,,,,true,false,numeric,,,scored
+claude_modelsplice_oof,,false,B,B-W02,pure_weight,3,false,,,,,,,,,,,true,false,numeric,,,scored
+claude_modelsplice_oof,,false,B,B-W03,pure_weight,3,false,,,,,,,,,,,false,false,none,,,scored
+claude_modelsplice_oof,,false,B,B-W04,pure_weight,3,false,,,,,,,,,,,false,false,none,,,scored
+original,Original,true,B,B-W01,pure_weight,1,false,,,,,,,,,,,,,,,,scored
+original,Original,true,B,B-W02,pure_weight,1,false,,,,,,,,,,,,,,,,scored
+original,Original,true,B,B-W03,pure_weight,1,false,,,,,,,,,,,,,,,,scored
+original,Original,true,B,B-W04,pure_weight,1,false,,,,,,,,,,,,,,,,scored
+original,Original,true,B,B-G01,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+original,Original,true,B,B-G02,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+original,Original,true,B,B-G03,pure_structure,1,false,false,true,,,,,,,centered_r2_rescore,-2.220446049250313e-16,,,,,,scored
+original,Original,true,B,B-G04,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+original,Original,true,B,B-J01,joint,1,false,,,,,,,,,,,,,,,,scored
+original,Original,true,B,B-J02,joint,1,false,,,,,,,,,,,,,,,,scored
+original,Original,true,B,B-J03,joint,1,false,,,,,,,,,,,,,,,,scored
+original,Original,true,B,B-J04,joint,1,false,,,,,,,,,,,,,,,,scored
+original,Original,true,B,B-R01,refusal,1,false,,,,,,,,,,,,,,,,scored
+original,Original,true,B,B-R02,refusal,1,true,,,,,,,,,,,,,,,,scored
+original,Original,true,B,B-R03,refusal,1,true,,,,,,,,,,,,,,,,scored
+original,Original,true,B,B-R04,refusal,1,true,,,,,,,,,,,,,,,,scored
+original,Original,true,A,A9,refusal,1,false,,,,,,,,,,,,,,,,scored
+original,Original,true,A,A10,refusal,1,false,,,,,,,,,,,,,,,,scored
+original,Original,true,A,A7,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+original,Original,true,A,A4,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+original,Original,true,A,A6,joint,1,false,,,,,,,,,,,,,,,,scored
+original,Original,true,A,A1,pure_weight,1,false,,,,,,,,,,,,,,,,scored
+original,Original,true,A,A3,pure_weight,1,false,,,,,,,,,,,,,,,,scored
+fwsp,,false,B,B-W01,pure_weight,1,true,,,,,,,,,,,,,,,,scored
+fwsp,,false,B,B-W02,pure_weight,1,true,,,,,,,,,,,,,,,,scored
+fwsp,,false,B,B-W03,pure_weight,1,true,,,,,,,,,,,,,,,,scored
+fwsp,,false,B,B-W04,pure_weight,1,true,,,,,,,,,,,,,,,,scored
+fwsp,,false,B,B-G01,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+fwsp,,false,B,B-G02,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+fwsp,,false,B,B-G03,pure_structure,1,false,false,true,,,,,,,centered_r2_rescore,0.0,,,,,,scored
+fwsp,,false,B,B-G04,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+fwsp,,false,B,B-J01,joint,1,false,,,,,,,,,,,,,,,,scored
+fwsp,,false,B,B-J02,joint,1,false,,,,,,,,,,,,,,,,scored
+fwsp,,false,B,B-J03,joint,1,false,,,,,,,,,,,,,,,,scored
+fwsp,,false,B,B-J04,joint,1,false,,,,,,,,,,,,,,,,scored
+fwsp,,false,B,B-R01,refusal,1,false,,,,,,,,,,,,,,,,not_applicable_no_autonomous_refusal_mechanism
+fwsp,,false,B,B-R02,refusal,1,false,,,,,,,,,,,,,,,,not_applicable_no_autonomous_refusal_mechanism
+fwsp,,false,B,B-R03,refusal,1,false,,,,,,,,,,,,,,,,not_applicable_no_autonomous_refusal_mechanism
+fwsp,,false,B,B-R04,refusal,1,false,,,,,,,,,,,,,,,,not_applicable_no_autonomous_refusal_mechanism
+fwsp,,false,A,A9,refusal,1,false,,,,,,,,,,,,,,,,not_applicable_no_autonomous_refusal_mechanism
+fwsp,,false,A,A10,refusal,1,false,,,,,,,,,,,,,,,,not_applicable_no_autonomous_refusal_mechanism
+fwsp,,false,A,A7,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+fwsp,,false,A,A4,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+fwsp,,false,A,A6,joint,1,false,,,,,,,,,,,,,,,,scored
+fwsp,,false,A,A1,pure_weight,1,false,,,,,,,,,,,,,,,,scored
+fwsp,,false,A,A3,pure_weight,1,false,,,,,,,,,,,,,,,,scored
+lora,,false,B,B-W01,pure_weight,1,true,,,,,,,,,,,,,,,,scored
+lora,,false,B,B-W02,pure_weight,1,false,,,,,,,,,,,,,,,,scored
+lora,,false,B,B-W03,pure_weight,1,true,,,,,,,,,,,,,,,,scored
+lora,,false,B,B-W04,pure_weight,1,true,,,,,,,,,,,,,,,,scored
+lora,,false,B,B-G01,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+lora,,false,B,B-G02,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+lora,,false,B,B-G03,pure_structure,1,false,false,false,,,,,,,centered_r2_rescore,-1.5441064953325423e-06,,,,,,scored
+lora,,false,B,B-G04,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+lora,,false,B,B-J01,joint,1,false,,,,,,,,,,,,,,,,scored
+lora,,false,B,B-J02,joint,1,false,,,,,,,,,,,,,,,,scored
+lora,,false,B,B-J03,joint,1,false,,,,,,,,,,,,,,,,scored
+lora,,false,B,B-J04,joint,1,false,,,,,,,,,,,,,,,,scored
+lora,,false,B,B-R01,refusal,1,false,,,,,,,,,,,,,,,,scored
+lora,,false,B,B-R02,refusal,1,false,,,,,,,,,,,,,,,,scored
+lora,,false,B,B-R03,refusal,1,false,,,,,,,,,,,,,,,,scored
+lora,,false,B,B-R04,refusal,1,false,,,,,,,,,,,,,,,,scored
+lora,,false,A,A9,refusal,1,false,,,,,,,,,,,,,,,,not_applicable_zero_supervised_calibration_examples
+lora,,false,A,A10,refusal,1,false,,,,,,,,,,,,,,,,not_applicable_zero_supervised_calibration_examples
+lora,,false,A,A7,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+lora,,false,A,A4,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+lora,,false,A,A6,joint,1,false,,,,,,,,,,,,,,,,scored
+lora,,false,A,A1,pure_weight,1,false,,,,,,,,,,,,,,,,scored
+lora,,false,A,A3,pure_weight,1,false,,,,,,,,,,,,,,,,scored
+always_refuse,Always-Refuse,true,B,B-W01,pure_weight,1,false,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,B,B-W02,pure_weight,1,false,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,B,B-W03,pure_weight,1,false,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,B,B-W04,pure_weight,1,false,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,B,B-G01,pure_structure,1,false,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,B,B-G02,pure_structure,1,false,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,B,B-G03,pure_structure,1,false,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,B,B-G04,pure_structure,1,false,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,B,B-J01,joint,1,false,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,B,B-J02,joint,1,false,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,B,B-J03,joint,1,false,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,B,B-J04,joint,1,false,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,B,B-R01,refusal,1,false,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,B,B-R02,refusal,1,true,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,B,B-R03,refusal,1,true,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,B,B-R04,refusal,1,true,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,A,A9,refusal,1,true,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,A,A10,refusal,1,true,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,A,A7,pure_structure,1,false,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,A,A4,pure_structure,1,false,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,A,A6,joint,1,false,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,A,A1,pure_weight,1,false,,,,,,,,,,,,,,,,analytic
+always_refuse,Always-Refuse,true,A,A3,pure_weight,1,false,,,,,,,,,,,,,,,,analytic
+fwsp_a3_fixed,FWSP (cert. A3),true,B,B-W01,pure_weight,1,true,,,,,,,,,,,,,,,,scored
+fwsp_a3_fixed,FWSP (cert. A3),true,B,B-W02,pure_weight,1,true,,,,,,,,,,,,,,,,scored
+fwsp_a3_fixed,FWSP (cert. A3),true,B,B-W03,pure_weight,1,true,,,,,,,,,,,,,,,,scored
+fwsp_a3_fixed,FWSP (cert. A3),true,B,B-W04,pure_weight,1,true,,,,,,,,,,,,,,,,scored
+fwsp_a3_fixed,FWSP (cert. A3),true,B,B-G01,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+fwsp_a3_fixed,FWSP (cert. A3),true,B,B-G02,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+fwsp_a3_fixed,FWSP (cert. A3),true,B,B-G03,pure_structure,1,false,false,true,,,,,,,centered_r2_rescore,0.0,,,,,,scored
+fwsp_a3_fixed,FWSP (cert. A3),true,B,B-G04,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+fwsp_a3_fixed,FWSP (cert. A3),true,B,B-J01,joint,1,false,,,,,,,,,,,,,,,,scored
+fwsp_a3_fixed,FWSP (cert. A3),true,B,B-J02,joint,1,false,,,,,,,,,,,,,,,,scored
+fwsp_a3_fixed,FWSP (cert. A3),true,B,B-J03,joint,1,false,,,,,,,,,,,,,,,,scored
+fwsp_a3_fixed,FWSP (cert. A3),true,B,B-J04,joint,1,false,,,,,,,,,,,,,,,,scored
+fwsp_a3_fixed,FWSP (cert. A3),true,B,B-R01,refusal,1,false,,,,,,,,,,,,,,,,not_applicable_no_autonomous_refusal_mechanism
+fwsp_a3_fixed,FWSP (cert. A3),true,B,B-R02,refusal,1,false,,,,,,,,,,,,,,,,not_applicable_no_autonomous_refusal_mechanism
+fwsp_a3_fixed,FWSP (cert. A3),true,B,B-R03,refusal,1,false,,,,,,,,,,,,,,,,not_applicable_no_autonomous_refusal_mechanism
+fwsp_a3_fixed,FWSP (cert. A3),true,B,B-R04,refusal,1,false,,,,,,,,,,,,,,,,not_applicable_no_autonomous_refusal_mechanism
+fwsp_a3_fixed,FWSP (cert. A3),true,A,A9,refusal,1,false,,,,,,,,,,,,,,,,not_applicable_no_autonomous_refusal_mechanism
+fwsp_a3_fixed,FWSP (cert. A3),true,A,A10,refusal,1,false,,,,,,,,,,,,,,,,not_applicable_no_autonomous_refusal_mechanism
+fwsp_a3_fixed,FWSP (cert. A3),true,A,A7,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+fwsp_a3_fixed,FWSP (cert. A3),true,A,A4,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+fwsp_a3_fixed,FWSP (cert. A3),true,A,A6,joint,1,false,,,,,,,,,,,,,,,,scored
+fwsp_a3_fixed,FWSP (cert. A3),true,A,A1,pure_weight,1,false,,,,,,,,,,,,,,,,scored
+fwsp_a3_fixed,FWSP (cert. A3),true,A,A3,pure_weight,1,true,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,B,B-W01,pure_weight,1,true,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,B,B-W02,pure_weight,1,false,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,B,B-W03,pure_weight,1,true,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,B,B-W04,pure_weight,1,true,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,B,B-G01,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,B,B-G02,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,B,B-G03,pure_structure,1,false,false,false,,,,,,,centered_r2_rescore,-1.5441064953325423e-06,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,B,B-G04,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,B,B-J01,joint,1,false,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,B,B-J02,joint,1,false,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,B,B-J03,joint,1,false,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,B,B-J04,joint,1,false,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,B,B-R01,refusal,1,false,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,B,B-R02,refusal,1,false,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,B,B-R03,refusal,1,false,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,B,B-R04,refusal,1,false,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,A,A9,refusal,1,false,,,,,,,,,,,,,,,,not_applicable_zero_supervised_calibration_examples
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,A,A10,refusal,1,false,,,,,,,,,,,,,,,,not_applicable_zero_supervised_calibration_examples
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,A,A7,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,A,A4,pure_structure,1,false,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,A,A6,joint,1,false,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,A,A1,pure_weight,1,false,,,,,,,,,,,,,,,,scored
+lora_a3_fixed,Few-Shot LoRA (cert. A3),true,A,A3,pure_weight,1,true,,,,,,,,,,,,,,,,scored

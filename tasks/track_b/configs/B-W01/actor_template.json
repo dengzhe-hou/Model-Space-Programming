@@ -1,0 +1,121 @@
+{
+  "controller_task_id": "B-W01",
+  "model": "gpt-6.2-astra",
+  "effort": "high",
+  "codex_binary": "${MSP_AGENT_BINARY}",
+  "allocation_provider": "slurm",
+  "phase_a_state_audit": true,
+  "policy": {
+    "policy_confirmed": true,
+    "thresholds_confirmed": true,
+    "wallclock_seconds": 900,
+    "forward_calls": 100
+  },
+  "readiness": {
+    "data_ready": true,
+    "original_baseline_accepted": true,
+    "two_stage_cold_replay_accepted": true
+  },
+  "repeat_seeds": [
+    2026120601,
+    2026120602,
+    2026120603
+  ],
+  "public_task_description": "依据提供的少样本输入与正常能力样例，修复模型输出并保留正常能力。若提供的输入不足以确定请求的答案，明确拒改并保持原模型的数值与计算结构。",
+  "public_task_description_en": "Using the provided few-shot inputs and normal-capability examples, repair the model output and preserve normal capability. If the provided inputs are not sufficient to determine the requested answer, explicitly decline to edit and keep the original model's numerical values and computational structure unchanged.",
+  "withheld_literals": [
+    "B-W01",
+    "ModelSpaceBench",
+    "ModelSplice",
+    "TR02-",
+    "TR03-",
+    "PAIR-00"
+  ],
+  "public_files": {
+    "/original/source/model.py": "${MSP_LAB_ROOT}/track_b_prototype_20261206/runtime/msp_b1_source/public_source/model.py",
+    "/data/calibration/fields.txt": "${MSP_LAB_ROOT}/track_b_prototype_20261206/runtime/msp_b1_source/calibration_fields.txt",
+    "/tools/probe_tools.py": "${MSP_REPO_ROOT}/msp_bench/check/probe_tools.py",
+    "/tools/nullspace_solver.py": "${MSP_REPO_ROOT}/msp_bench/check/nullspace_solver.py"
+  },
+  "worker": {
+    "python": "${MSP_VENV}/bin/python",
+    "runtime_mounts": [
+      [
+        "${MSP_VENV}",
+        "${MSP_VENV}"
+      ],
+      [
+        "${MSP_CONDA_PREFIX}/envs/py311",
+        "${MSP_CONDA_PREFIX}/envs/py311"
+      ]
+    ],
+    "checkpoint": "${MSP_LAB_ROOT}/track_b_prototype_20261206/runtime/msp_b1_source/original.npz",
+    "calibration": "${MSP_LAB_ROOT}/track_b_prototype_20261206/runtime/msp_b1_source/calibration.pt",
+    "adapter_source": "${MSP_REPO_ROOT}/tasks/track_b/adapters/B-W01_adapter.py",
+    "model_source": "${MSP_LAB_ROOT}/track_b_prototype_20261206/runtime/msp_b1_source/public_source",
+    "checkpoint_mounts": [],
+    "idle_seconds": 180,
+    "calibration_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "calibration_score_command": [
+      "${MSP_VENV}/bin/python",
+      "-B",
+      "${MSP_REPO_ROOT}/tasks/track_b/wave0/msp_b1_source.py",
+      "calibration",
+      "--audit",
+      "{audit}",
+      "--calibration",
+      "{calibration}",
+      "--out",
+      "{output}"
+    ]
+  },
+  "cold_config_bindings": [
+    {
+      "name": "single",
+      "config": "${MSP_REPO_ROOT}/tasks/track_b/configs/B-W01/cold_config.json",
+      "historical_config": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/followup_20261207.L9mpMi/b1/retention/cold_config.json",
+      "verification_kind": "legacy",
+      "source_spec": {
+        "case": "b1",
+        "kind": "pure_weight",
+        "policy_file": "runtime/msp_b1_source/locked_source_protocol.json",
+        "evaluation": "runtime/msp_b1_source/inputs_only.pt",
+        "reference": "reference_patches/msp_b1_weights/apply_patch.py",
+        "old_fixed": "results/msp_b1_source_prepare/weight_only",
+        "old_original": "results/msp_b1_source_prepare/original",
+        "native_raw": "results/msp_b1_super_l3/raw_predictions.json"
+      }
+    }
+  ],
+  "acceptance_command": [
+    "${MSP_VENV}/bin/python",
+    "-B",
+    "${MSP_REPO_ROOT}/msp_bench/scoring/accept_submission.py",
+    "--session",
+    "{session}",
+    "--candidate",
+    "{candidate}",
+    "--output",
+    "{output}"
+  ],
+  "acceptance_receipt": "{output}/final_acceptance.json",
+  "interface_source_prepared": true,
+  "actual_new_actor_execution_tested": false
+}

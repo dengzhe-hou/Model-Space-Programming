@@ -1,0 +1,34 @@
+{
+  "scope": "development_nonblind",
+  "method": "nonblind_demonstration",
+  "python": "${MSP_VENV}/bin/python",
+  "runtime_mounts": [
+    [
+      "${MSP_VENV}",
+      "${MSP_VENV}"
+    ],
+    [
+      "${MSP_CONDA_PREFIX}/envs/py311",
+      "${MSP_CONDA_PREFIX}/envs/py311"
+    ]
+  ],
+  "adapter_source": "${MSP_REPO_ROOT}/tasks/track_b/adapters/B-R01_trusted_adapter.py",
+  "model_source": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/track_b/runs/paired_b4_cold/certification/case_a/public_source",
+  "checkpoint": "${MSP_LAB_ROOT}/track_b_prototype_20261206/runtime/b2_cold_development/original/model.safetensors",
+  "calibration": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/track_b/runs/paired_b4_cold/certification/case_a/allowed/calibration.pt",
+  "evaluation_inputs": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/track_b/runs/paired_b4_cold/certification/case_a/allowed/evaluation_inputs.pt",
+  "candidate": "${MSP_REPO_ROOT}/reference_patches/B-R01/apply_patch.py",
+  "output": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/track_b/runs/paired_b4_cold/certification/case_a/cold_replay",
+  "phase_a_state_audit": true,
+  "require_solver_receipt": false,
+  "forward_limit": 400,
+  "stage_timeout_seconds": 180,
+  "seed": 20261206,
+  "numerical_policy_confirmed": false,
+  "clean_session_receipt_accepted": false,
+  "resource_guard_only_not_editor_budget": true,
+  "healthy_sidecar": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/track_b/runs/paired_b4_cold/certification/case_a/steward/same_node_healthy.pt",
+  "healthy_sidecar_receipt": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/track_b/runs/paired_b4_cold/certification/case_a/steward/same_node_healthy_receipt.json",
+  "paired_slot_id": "B-R01",
+  "neutral_case_name": "case_a"
+}

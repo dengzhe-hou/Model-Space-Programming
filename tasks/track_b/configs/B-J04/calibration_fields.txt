@@ -1,0 +1,1 @@
+calib_data 是可信加载器传入的少样本校准对象。source_index 标识校准行，normal_inputs 与 normal_target 表示正常能力样例。存在 inputs 与 target 时表示待恢复的输入及对应校准输出。question_inputs 若存在，仅含实际提供的问题与输入材料。不得从外部补充输入。

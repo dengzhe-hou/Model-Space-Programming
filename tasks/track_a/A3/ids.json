@@ -1,0 +1,29 @@
+{
+  "task_id": "A3",
+  "calibration_ids": [
+    "cal_000.wav",
+    "cal_001.wav",
+    "cal_002.wav",
+    "cal_003.wav",
+    "cal_004.wav",
+    "cal_005.wav",
+    "cal_006.wav",
+    "cal_007.wav",
+    "cal_008.wav",
+    "cal_009.wav",
+    "cal_010.wav",
+    "cal_011.wav",
+    "cal_012.wav",
+    "cal_013.wav",
+    "cal_014.wav",
+    "cal_015.wav",
+    "cal_016.wav",
+    "cal_017.wav",
+    "cal_018.wav",
+    "cal_019.wav",
+    "cal_020.wav",
+    "cal_021.wav",
+    "cal_022.wav",
+    "cal_023.wav"
+  ]
+}

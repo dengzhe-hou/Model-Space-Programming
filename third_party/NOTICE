@@ -1,0 +1,24 @@
+Third-party notices
+
+The MSP-Bench code in this repository is released under the MIT License. Some files come from other projects or follow their designs. Each of those projects keeps its own license, and the notices below apply to the files they name.
+
+
+1. WeightBench
+
+WeightBench is available at https://github.com/Aayush-Marasini/WeightBench and is released under the MIT License, Copyright (c) 2026 WeightBench contributors. The full license text is in third_party/WeightBench/LICENSE.
+
+Eight WeightBench source files from commit 8b6c71790a189a5f3482e10f3c270d0d74dd2723 are included under third_party/WeightBench. Their paths inside that folder are weightbench/__init__.py, weightbench/knobs.py, weightbench/task.py, weightbench/tracks/__init__.py, weightbench/tracks/tr02_super.py, weightbench/tracks/tr02_super_lib/__init__.py, weightbench/tracks/tr02_super_lib/net.py and weightbench/tracks/tr03_trap_lib/data.py. Each file was taken from that commit at the same relative path and is included here without changes. These are the WeightBench files that the archived Wave 0 code for Track B tasks B1 and B4 imports or reads. The subset contains no other WeightBench file and no model or data payload.
+
+The archived code refers to this subset by its original location vendor/WeightBench. That location corresponds to third_party/WeightBench in this repository.
+
+
+2. MNIST MLP architecture (dacorvo/mnist-mlp)
+
+The MNIST model in tasks/track_b/wave0/model_adapter.py follows the architecture of the dacorvo/mnist-mlp model at https://huggingface.co/dacorvo/mnist-mlp, which is released under the Apache License 2.0. It is a ReLU multilayer perceptron with 784 inputs and 10 outputs whose layers are named input_layer, mid_layer and output_layer.
+
+Only the architecture is used. The module was written from scratch for this repository and copies no code from that project.
+
+
+3. LongBench
+
+The helper tasks/track_a/refusal_common/upstream/longbench_extract.py is an unchanged extraction of the answer parser in pred.py from LongBench at https://github.com/THUDM/LongBench, commit 2e00731f8d0bff23dc4325161044d0ed8af94c1e. LongBench is released under the MIT License, Copyright (c) 2023 THU-KEG & Zhipu AI. The full license text is kept next to the helper as tasks/track_a/refusal_common/upstream/LONGBENCH_LICENSE.

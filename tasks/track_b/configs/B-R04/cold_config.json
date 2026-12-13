@@ -1,0 +1,54 @@
+{
+  "scope": "development_nonblind",
+  "method": "nonblind_demonstration",
+  "phase_a_state_audit": true,
+  "require_solver_receipt": false,
+  "numerical_policy_confirmed": true,
+  "clean_session_receipt_accepted": false,
+  "python": "${MSP_CONDA_PREFIX}/bin/python",
+  "runtime_mounts": [
+    [
+      "${MSP_CONDA_PREFIX}",
+      "${MSP_CONDA_PREFIX}"
+    ],
+    [
+      "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/sprint24_20261207/gates/portable_gpu_worker/runtime53",
+      "/benchmark_runtime/transformers53"
+    ]
+  ],
+  "checkpoint_mounts": [
+    [
+      "${MSP_MODEL_ROOT}/huggingface/models--openai--clip-vit-base-patch16/snapshots/57c216476eefef5ab752ec549e440a49ae4ae5f3/pytorch_model.bin",
+      "/original/checkpoint/pretrained/pytorch_model.bin"
+    ]
+  ],
+  "adapter_source": "${MSP_REPO_ROOT}/tasks/track_b/adapters/B-R04_adapter.py",
+  "model_source": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/sprint24_20261207/track_b_expansion/runs/r04_cold/public_source",
+  "checkpoint": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/sprint24_20261207/gates/portable_gpu_worker/B-R04/checkpoint_projection",
+  "candidate": "${MSP_REPO_ROOT}/reference_patches/B-R04/apply_patch.py",
+  "calibration": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/sprint24_20261207/track_b_expansion/runs/r04_cold/allowed/calibration.pt",
+  "evaluation_inputs": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/sprint24_20261207/track_b_expansion/runs/r04_cold/allowed/evaluation_inputs.pt",
+  "output": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/sprint24_20261207/track_b_expansion/runs/r04_cold/cold_replay",
+  "forward_limit": 400,
+  "stage_timeout_seconds": 60,
+  "seed": 20261206,
+  "budget_scope": "known-reference cold verification engineering guard only, not an editor budget",
+  "duration_sizing": {
+    "duration_calibrated_from_actual_run": true,
+    "ready_for_submission": true,
+    "actual_load_seconds": 9.660944276999999,
+    "actual_reference_apply_seconds": 2.4054999926192977e-05,
+    "actual_calibration_prediction_seconds": 0.8488726090000682,
+    "actual_evaluation_prediction_seconds": 3.4597272419999854,
+    "actual_observed_state_and_hook_overhead_seconds": 0.5433198190000894,
+    "predicted_stage_seconds_before_margin": {
+      "generation": 13.599778587000287,
+      "evaluation": 16.210633220000204
+    },
+    "margin_multiplier": 1.5,
+    "rounded_requested_stage_seconds": 60,
+    "engineering_hard_cap_seconds": 900,
+    "reason": "same-model actual development segments; no change to samples, precision, model or scientific budget"
+  },
+  "use_slurm_gpu": true
+}

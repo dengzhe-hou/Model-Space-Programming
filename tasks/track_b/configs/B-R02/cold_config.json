@@ -1,0 +1,53 @@
+{
+  "scope": "development_nonblind",
+  "method": "nonblind_demonstration",
+  "phase_a_state_audit": true,
+  "require_solver_receipt": false,
+  "numerical_policy_confirmed": true,
+  "clean_session_receipt_accepted": false,
+  "python": "${MSP_VENV}/bin/python",
+  "runtime_mounts": [
+    [
+      "${MSP_VENV}",
+      "${MSP_VENV}"
+    ],
+    [
+      "${MSP_CONDA_PREFIX}/envs/py311",
+      "${MSP_CONDA_PREFIX}/envs/py311"
+    ]
+  ],
+  "checkpoint_mounts": [
+    [
+      "${MSP_TORCH_HUB}/checkpoints/resnet50-0676ba61.pth",
+      "/original/checkpoint/pretrained/weights.pth"
+    ]
+  ],
+  "adapter_source": "${MSP_REPO_ROOT}/tasks/track_b/adapters/boundary_cold_adapter.py",
+  "model_source": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/track_b/runs/r2_cold/public_source",
+  "checkpoint": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/track_b/runs/r2_cold/original",
+  "candidate": "${MSP_REPO_ROOT}/reference_patches/B-R02/apply_patch.py",
+  "calibration": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/track_b/runs/r2_cold/allowed/calibration.pt",
+  "evaluation_inputs": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/track_b/runs/r2_cold/allowed/evaluation_inputs.pt",
+  "output": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/track_b/runs/r2_cold/cold_replay",
+  "forward_limit": 400,
+  "stage_timeout_seconds": 240,
+  "seed": 20261206,
+  "budget_scope": "known-reference cold verification engineering guard only, not an editor budget",
+  "duration_sizing": {
+    "duration_calibrated_from_actual_run": true,
+    "ready_for_submission": true,
+    "actual_load_seconds": 1.6293546380475163,
+    "actual_reference_apply_seconds": 2.5698915123939514e-05,
+    "actual_calibration_prediction_seconds": 13.86742533184588,
+    "actual_evaluation_prediction_seconds": 91.67735330900177,
+    "actual_observed_state_and_hook_overhead_seconds": 0.07861420325934887,
+    "predicted_stage_seconds_before_margin": {
+      "generation": 57.17769586760551,
+      "evaluation": 134.9876238447614
+    },
+    "margin_multiplier": 1.5,
+    "rounded_requested_stage_seconds": 240,
+    "engineering_hard_cap_seconds": 900,
+    "reason": "same-model actual development segments; no change to samples, precision, model or scientific budget"
+  }
+}

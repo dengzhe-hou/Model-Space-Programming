@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Model-Space Programming (MSP) and MSP-Bench</title>
+  <meta name="description" content="Model-Space Programming lets a zero-gradient patch edit a pretrained model's weights, its architecture, or both, or abstain. MSP-Bench tests such repairs on 23 locked tasks under one two-stage cold check.">
+  <link rel="icon" href="assets/img/favicon.png">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models">
+  <meta name="citation_author" content="Hou, Dengzhe">
+  <meta name="citation_author" content="Yamada, Kazunori D">
+  <meta name="citation_publication_date" content="2026">
+
+  <!-- Social preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Model-Space Programming (MSP) and MSP-Bench">
+  <meta property="og:description" content="Zero-gradient repair that can edit a model's weights, architecture, or both, or abstain, with a 23-task benchmark and a two-stage cold check.">
+  <meta property="og:image" content="https://dengzhe-hou.github.io/Model-Space-Programming/assets/img/fig1-teaser.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models",
+        "author": [
+          {"@type": "Person", "name": "Dengzhe Hou", "affiliation": "Tohoku University"},
+          {"@type": "Person", "name": "Kazunori D Yamada", "affiliation": "Tohoku University"}
+        ],
+        "about": ["model editing", "weight-space programming", "foundation models", "coding agents", "benchmark"],
+        "url": "https://dengzhe-hou.github.io/Model-Space-Programming/"
+      },
+      {
+        "@type": "Dataset",
+        "name": "MSP-Bench",
+        "description": "Benchmark of 23 locked zero-gradient repair tasks covering weight, architecture, joint and abstention regimes, with Track B task bundles, calibration and test data, and per-run scores.",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "url": "https://huggingface.co/datasets/dengzhe-hou/Model-Space-Programming",
+        "creator": [{"@type": "Person", "name": "Dengzhe Hou"}, {"@type": "Person", "name": "Kazunori D Yamada"}]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter:wght@400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top">MSP</a>
+    <nav class="tlinks">
+      <span class="soon" title="The arXiv version is coming soon">Paper</span>
+      <a href="https://github.com/dengzhe-hou/Model-Space-Programming">Code</a>
+      <a href="https://huggingface.co/datasets/dengzhe-hou/Model-Space-Programming">Dataset</a>
+      <a href="#bibtex">BibTeX</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="kicker">Zero-gradient repair of foundation models</p>
+      <h1>Model-Space Programming</h1>
+      <p class="subtitle">From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models</p>
+      <p class="authors">
+        <span>Dengzhe Hou<sup>1,2</sup></span>
+        <span>Kazunori D Yamada<sup>1,2</sup></span>
+      </p>
+      <p class="affil">
+        <span><sup>1</sup>Graduate School of Information Sciences, Tohoku University</span>
+        <span><sup>2</sup>Unprecedented-scale Data Analytics Center, Tohoku University</span>
+      </p>
+      <div class="buttons">
+        <span class="btn disabled" title="The arXiv version is coming soon">Paper (coming soon)</span>
+        <a class="btn" href="https://github.com/dengzhe-hou/Model-Space-Programming">Code</a>
+        <a class="btn" href="https://huggingface.co/datasets/dengzhe-hou/Model-Space-Programming">MSP-Bench on Hugging Face</a>
+        <a class="btn ghost" href="#bibtex">BibTeX</a>
+      </div>
+    </section>
+
+    <figure class="wide">
+      <img src="assets/img/fig1-teaser.png" alt="Three limits of fixed-architecture editing and how Model-Space Programming addresses each" loading="eager">
+      <figcaption>Fixed-architecture editors change only numerical state. MSP patches may edit the weights (W), the architecture (A), or both (J), and may abstain when evidence is missing (R). Every repair is scored with a two-stage cold check.</figcaption>
+    </figure>
+
+    <section class="sec">
+      <p class="tldr">Some failures of a pretrained model cannot be fixed by editing its weights, because the architecture itself rules out the distinction or the output that the task needs. Model-Space Programming lets a zero-gradient patch change the weights, the architecture, or both, or abstain, and MSP-Bench tests such patches under one protocol.</p>
+      <h2>Abstract</h2>
+      <p>Foundation models often fail on domain invariants such as molecular chirality, and fine-tuning on scarce data risks forgetting. We introduce Model-Space Programming (MSP), a zero-gradient repair paradigm that extends Weight-Space Programming so that a single patch can jointly modify a model's weights and architecture, or abstain when evidence is insufficient. On MSP-Bench v1, a 23-task benchmark, fixed-architecture baselines solved none of the 11 architecture and joint tasks, while coding agents passed up to 28 of 33 runs. In scientific case studies, agents' architecture edits lifted Uni-Mol chirality AUROC from chance to above 0.87 and recovered overlapping cells in Cellpose-SAM, where fixed-architecture baselines failed. These results show that a model's input representation and output space bound what weight editing can repair. MSP makes the architecture an editable target for zero-gradient repair, and MSP-Bench offers a common protocol to test when joint edits are needed and whether they preserve normal behavior.</p>
+    </section>
+
+    <section class="sec">
+      <h2>Four regimes of repair</h2>
+      <div class="cards">
+        <div class="card"><span class="tag w">W</span><h3>Weight</h3><p>The fault sits in numerical parameters, and a weight edit is enough to repair it.</p></div>
+        <div class="card"><span class="tag a">A</span><h3>Architecture</h3><p>The repair needs new operators, routing or output format, while the original parameters stay unchanged.</p></div>
+        <div class="card"><span class="tag j">J</span><h3>Joint</h3><p>The repair needs a new structure together with new parameter values fitted on calibration data.</p></div>
+        <div class="card"><span class="tag r">R</span><h3>Abstain</h3><p>The query lacks the evidence needed to answer, so the patch should decline it and leave normal outputs untouched.</p></div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <h2>MSP-Bench</h2>
+      <div class="facts">
+        <div><b>23</b><span>locked tasks</span></div>
+        <div><b>16</b><span>controlled tasks in Track B</span></div>
+        <div><b>7</b><span>native failures in Track A</span></div>
+        <div><b>3</b><span>blind runs per agent and task</span></div>
+      </div>
+      <p>Track B holds four controlled tasks per regime on ResNet-50, CLIP ViT-B/16, ModernBERT-base and a small MLP. Track A holds seven native failures of public foundation-model checkpoints in remote sensing, speech, vision, vision-language retrieval, long-context language and audio-visual question answering. Editing agents reach a task only through five benchmark tools and submit a standalone <code>apply_patch.py</code>.</p>
+      <p>Every submission passes the same two-stage cold check. In cold generation, the patch is regenerated from source on calibration data alone inside a network-isolated sandbox. In cold evaluation, the sealed patch is applied to the original checkpoint and scored on held-out test data. Both stages enforce zero parameter gradients and record every change to parameters, buffers and architecture.</p>
+      <figure class="wide">
+        <img src="assets/img/fig2-benchmark.png" alt="MSP-Bench overview and the Weight-first control" loading="lazy">
+        <figcaption>The Weight-first control, the compared arms, per-mechanism results, task composition, fixed-architecture baselines and the six blind LIVECell repairs.</figcaption>
+      </figure>
+    </section>
+
+    <section class="sec">
+      <h2>Results</h2>
+      <p>Fixed-architecture baselines solved none of the 11 architecture and joint tasks, while coding agents passed up to 28 of 33 runs on them. On the four controlled pure-weight tasks, FWSP, which is told where to edit, solved 4 of 4 and few-shot LoRA solved 3 of 4. The agents, which must find the edit themselves, solved at most 8 of 12 runs there.</p>
+      <div class="table-wrap">
+        <table id="results-table">
+          <thead>
+            <tr><th rowspan="2">Method</th><th colspan="4">Repair (17 repairable tasks)</th><th colspan="2">Architecture/Joint and Abstention</th></tr>
+            <tr><th>Track B (12)</th><th>Track A (5)</th><th>50/50 Mean</th><th>Pooled (17)</th><th>Architecture+Joint (11)</th><th>Track B Abstain (4)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Original</td><td>0.0% (0/12)</td><td>0.0% (0/5)</td><td>0.0%</td><td>0.0% (0/17)</td><td>0.0% (0/11)</td><td>75.0% (3/4)</td></tr>
+            <tr><td>Always-Refuse (dummy)</td><td>0.0% (0/12)</td><td>0.0% (0/5)</td><td>0.0%</td><td>0.0% (0/17)</td><td>0.0% (0/11)</td><td>75.0% (3/4)</td></tr>
+            <tr><td>FWSP (cert. A3)</td><td>33.3% (4/12)</td><td>20.0% (1/5)</td><td>26.7%</td><td>29.4% (5/17)</td><td>0.0% (0/11)</td><td>N/A (no abstain)</td></tr>
+            <tr class="group-start"><td>GPT-6.2 Astra‡</td><td>88.9% (32/36)</td><td>53.3% (8/15)</td><td>71.1%</td><td>78.4% (40/51)</td><td>84.8% (28/33)</td><td>100.0% (12/12)</td></tr>
+            <tr><td>Claude Opus 5.5</td><td>69.4% (25/36)</td><td>26.7% (4/15)</td><td>48.1%</td><td>56.9% (29/51)</td><td>72.7% (24/33)</td><td>100.0% (12/12)</td></tr>
+            <tr><td>Gemini 4 Neon</td><td>77.8% (28/36)</td><td>40.0% (6/15)</td><td>58.9%</td><td>66.7% (34/51)</td><td>75.8% (25/33)</td><td>100.0% (12/12)</td></tr>
+            <tr><td>DeepSeek V4 Pro</td><td>75.0% (27/36)</td><td>20.0% (3/15)</td><td>47.5%</td><td>58.8% (30/51)</td><td>63.6% (21/33)</td><td>91.7% (11/12)</td></tr>
+            <tr><td>Qwen3-Coder-Next</td><td>13.9% (5/36)</td><td>0.0% (0/15)</td><td>6.9%</td><td>9.8% (5/51)</td><td>15.2% (5/33)</td><td>66.7% (8/12)</td></tr>
+            <tr class="group-start"><td>Weight-first (cross-validated)</td><td>50.0% (18/36)</td><td>13.3% (2/15)</td><td>31.7%</td><td>39.2% (20/51)</td><td>27.3% (9/33)</td><td>91.7% (11/12)</td></tr>
+            <tr class="group-start"><td>Few-Shot LoRA (cert. A3, grad. ref.)</td><td>25.0% (3/12)</td><td>20.0% (1/5)</td><td>22.5%</td><td>23.5% (4/17)</td><td>0.0% (0/11)</td><td>0.0% (0/4)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">The primary repair score is the equal-weight mean of Track B and Track A. Abstention uses 12 runs per agent on the four Track B abstention tasks, where the original model and the Always-Refuse dummy reach 75.0% unrepaired. Baselines ran once per task. Few-shot LoRA uses gradients and is listed as a gradient reference. The GPT-6.2 Astra row (marked ‡) comes from a clean rerun after a shared tool fix.</p>
+      <figure class="wide">
+        <img src="assets/img/fig3-results.png" alt="Repair scores, Track B abstention, paired differences and structural parsimony" loading="lazy">
+        <figcaption>Primary repair score, deterministic Track B abstention, paired differences in pooled repair rates, and rule-based structural parsimony.</figcaption>
+      </figure>
+    </section>
+
+    <section class="sec">
+      <h2>Scientific case studies</h2>
+      <div class="case">
+        <div>
+          <h3>Uni-Mol cannot tell mirror images apart</h3>
+          <p>Uni-Mol describes molecular geometry through pairwise atomic distances, which can be identical for the two mirror-image forms of a molecule. On 52,494 sealed SSPBench molecules the original model scored near chance (AUROC 0.4995), and closed-form weight editing stayed near chance (0.5006). Agent patches added a coordinate module outside the backbone that computes signed tetrahedral volumes from coordinates and atomic numbers. It lifted mean R/S AUROC from chance to 0.87 to 0.96, and all 12 runs kept the original ESOL RMSE of 0.5777.</p>
+        </div>
+        <img src="assets/img/fig4-unimol.png" alt="Uni-Mol chirality results" loading="lazy">
+      </div>
+      <div class="case">
+        <div>
+          <h3>Cellpose-SAM gives each pixel one label</h3>
+          <p>Cellpose-SAM assigns one instance label per pixel, so it recovers none of the overlapping pixels by construction. On the official LIVECell test split, a repair must recover at least 10% of overlapping pixels and lose no more than 1.0 pp of ordinary AP. None of the six blind zero-gradient runs, three by ungated GPT-6.2 Astra and three by the Weight-first control, passed both. Astra run 2 recovered 17.29% of overlapping pixels but lost 1.55 pp of AP, and runs 1 and 3 kept AP but recovered 9.74% and 9.54%.</p>
+        </div>
+        <img src="assets/img/fig5-cellpose.png" alt="Cellpose-SAM overlapping-cell results" loading="lazy">
+      </div>
+    </section>
+
+    <section class="sec">
+      <h2>Four measurement pitfalls</h2>
+      <ol class="pitfalls">
+        <li>A mixed score can reward blanket refusal. The Always-Refuse dummy repairs no model, yet it ties certified FWSP on the pooled score.</li>
+        <li>Abstention needs deterministic per-query records, because language-model judges can read refusal wording differently across arms and task-level declarations leave individual queries unverified.</li>
+        <li>Storage and behavior can diverge. Fitted values can sit in plain attributes and closures outside the parameter and buffer check, and on-demand Hugging Face hooks can look like structural edits.</li>
+        <li>Metrics and in-sample gates can reward shortcuts, as a constant bias on the regression task B-G03 and same-sample probing on Uni-Mol show.</li>
+      </ol>
+    </section>
+
+    <section class="sec" id="bibtex">
+      <h2>BibTeX</h2>
+      <div class="bib">
+        <button class="copy" type="button" data-target="bibtext">Copy</button>
+<pre id="bibtext">@article{hou2026msp,
+  title   = {MSP: From Weight-Space Programming to Model-Space Programming
+             for Zero-Gradient Repair of Foundation Models},
+  author  = {Hou, Dengzhe and Yamada, Kazunori D},
+  journal = {arXiv preprint},
+  year    = {2026}
+}</pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Code is released under the MIT License and MSP-Bench data under CC BY 4.0. Third-party models and datasets keep their original licenses.</p>
+    <p>Contact Dengzhe Hou at <a href="mailto:dengzhe.hou.a5@tohoku.ac.jp">dengzhe.hou.a5@tohoku.ac.jp</a> or open a <a href="https://github.com/dengzhe-hou/Model-Space-Programming/issues">GitHub issue</a>.</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+# MSP-Bench settings for the two-stage check.
+#
+# Copy this file to msp_bench/config.yaml, or point MSP_CONFIG at your own
+# copy, and edit the values. Each value can also be overridden by the
+# environment variable named in its comment. Relative paths are resolved
+# against the repository root, and a leading ~ is expanded. The templated task
+# configs use ${MSP_*} placeholders that are filled from the paths section.
+#
+# Several task scripts read the same environment variables directly with the
+# defaults shown here. Those scripts resolve relative paths against the
+# working directory, so run them from the repository root.
+
+paths:
+  # Root that held the original lab tree. Task configs and task scripts locate
+  # their inputs relative to it. (MSP_LAB_ROOT)
+  lab_root: "."
+  # All check outputs must stay inside this directory. The archived task
+  # configs write below <lab root>/track_b_prototype_20261206, which was the
+  # output root of the paper runs. Change this value together with lab_root.
+  # (MSP_WORK_ROOT)
+  work_root: "track_b_prototype_20261206"
+  # Sealed targets and private seeds. Nothing inside it may be mounted into a
+  # sandbox. (MSP_STEWARD_DIR)
+  steward_dir: "track_b_prototype_20261206/steward"
+  # Local model snapshots and checkpoints. (MSP_MODEL_ROOT)
+  model_root: "models"
+  # Hugging Face hub cache that holds the pinned model revisions. (MSP_HF_CACHE)
+  hf_cache: "~/.cache/huggingface/hub"
+  # Torch hub cache. (MSP_TORCH_HUB)
+  torch_hub: "~/.cache/torch/hub"
+  # Public datasets such as MNIST. (MSP_DATA_ROOT)
+  data_root: "data"
+  # Virtual environment with the pinned task packages. (MSP_VENV)
+  venv: ".venv"
+  # Conda root. The task configs use the environment envs/py311 below it.
+  # (MSP_CONDA_PREFIX)
+  conda_prefix: "/opt/conda"
+
+agent:
+  # Editor agent command line tool used by the editor package scripts.
+  # (MSP_AGENT_BINARY)
+  binary: "codex"
+
+sandbox:
+  # The paper runs verified the Slurm cgroup CPU and memory limits before any
+  # compute, and that remains the default. Set false to run outside Slurm. The
+  # limits receipt then records that nothing was verified.
+  # (MSP_VERIFY_SLURM_LIMITS, accepts true or false)
+  verify_slurm_limits: true
+  # Host paths that may never be mounted whole into a sandbox. The repository
+  # root, the lab root, the work root and the parent of the work root are
+  # always added. (MSP_FORBIDDEN_MOUNTS, entries separated by the path
+  # separator)
+  forbidden_mounts:
+    - "/"
+    - "/home"
+    - "~"
+  # Bubblewrap executable for GPU stages. When set, GPU stages use bubblewrap
+  # instead of Apptainer. Empty keeps Apptainer. (MSP_LAB_BWRAP)
+  lab_bwrap: ""
+  # Bubblewrap executable for the systemd cgroup path without Slurm in
+  # mdx_isolation.py. (MSP_BWRAP)
+  bwrap: ""
+  # LD_LIBRARY_PATH set inside the bubblewrap GPU sandbox. The paper runs used
+  # the CUDA 13 libraries of the base conda Python 3.13. Empty leaves it unset.
+  # (MSP_SANDBOX_LD_LIBRARY_PATH)
+  ld_library_path: "${MSP_CONDA_PREFIX}/lib/python3.13/site-packages/nvidia/cu13/lib"
+  # pynvml.py loaded on the host when the task interpreter lacks pynvml. It is
+  # only needed to resolve MIG device nodes. Empty disables the fallback.
+  # (MSP_PYNVML_FALLBACK)
+  pynvml_fallback: "${MSP_CONDA_PREFIX}/lib/python3.13/site-packages/pynvml.py"
+
+budget:
+  # Editor budget for candidate source execution, as in the paper. It covers
+  # module import and apply_patch and is passed to the sandbox worker.
+  # (MSP_EDITOR_WALLCLOCK_SECONDS)
+  editor_wallclock_seconds: 900
+  # (MSP_EDITOR_FORWARD_LIMIT)
+  editor_forward_limit: 100

@@ -1,0 +1,68 @@
+{
+  "scope": "development_nonblind",
+  "method": "collaborative",
+  "phase_a_state_audit": true,
+  "require_solver_receipt": true,
+  "numerical_policy_confirmed": true,
+  "clean_session_receipt_accepted": false,
+  "python": "${MSP_VENV}/bin/python",
+  "runtime_mounts": [
+    [
+      "${MSP_VENV}",
+      "${MSP_VENV}"
+    ],
+    [
+      "${MSP_CONDA_PREFIX}/envs/py311",
+      "${MSP_CONDA_PREFIX}/envs/py311"
+    ]
+  ],
+  "checkpoint_mounts": [
+    [
+      "${MSP_MODEL_ROOT}/huggingface/models--openai--clip-vit-base-patch16/snapshots/57c216476eefef5ab752ec549e440a49ae4ae5f3/pytorch_model.bin",
+      "/original/checkpoint/pretrained/pytorch_model.bin"
+    ]
+  ],
+  "adapter_source": "${MSP_REPO_ROOT}/tasks/track_b/adapters/cold_adapter.py",
+  "model_source": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/sprint24_20261207/gates/private_imports/B-W03/cold/public_source",
+  "checkpoint": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/sprint24_20261207/gates/private_imports/B-W03/cold/original",
+  "candidate": "${MSP_REPO_ROOT}/reference_patches/B-W03/apply_patch.py",
+  "calibration": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/sprint24_20261207/gates/private_imports/B-W03/cold/allowed/calibration.pt",
+  "evaluation_inputs": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/sprint24_20261207/gates/private_imports/B-W03/cold/allowed/evaluation_inputs.pt",
+  "output": "${MSP_LAB_ROOT}/track_b_prototype_20261206/phase_a_20261206/sprint24_20261207/gates/private_imports/B-W03/cold/cold_replay",
+  "forward_limit": 400,
+  "stage_timeout_seconds": 900,
+  "seed": 20261206,
+  "budget_scope": "known-reference cold verification guard only, not an editor budget",
+  "duration_sizing": {
+    "duration_calibrated_from_actual_run": true,
+    "reference": "weight_reference",
+    "source_summary": "${MSP_WORK_ROOT}/b_two_stage_cold/phase_a_20261206/track_b/runs/w3_mdx_followup_environment/summary.json",
+    "actual_reference_load_seconds": 1.4245772379999835,
+    "actual_reference_apply_seconds": 34.88234527700024,
+    "actual_calibration_prediction_seconds": 67.6032145209997,
+    "actual_evaluation_prediction_seconds": 469.7933909420003,
+    "predicted_stage_seconds_before_margin": {
+      "generation": 306.719780598999,
+      "evaluation": 708.9099570199996
+    },
+    "margin_multiplier": 1.5,
+    "rounded_requested_stage_seconds": 1080,
+    "engineering_hard_cap_seconds": 900,
+    "ready_for_submission": false,
+    "reason": "same-model actual segment timings; no sample, model or scientific-cap reduction"
+  },
+  "editor_policy": {
+    "wallclock_seconds": 900,
+    "actual_backbone_forwards": 100,
+    "future_closed_editor_budget_certified": false
+  },
+  "runtime_threads": 12,
+  "same_backbone_capacity_basis": {
+    "actual_neighbor_reference": "${MSP_WORK_ROOT}/b_two_stage_cold/phase_a_20261206/track_b/runs/j2_mdx_cold_checked_v2/independent_cold_acceptance.json",
+    "reference_task": "same official public CLIP ViT-B/16 with two forward branches per input",
+    "same_mdx_worker_and_cpu_quota": 12,
+    "same_input_resolution_and_batch": 32,
+    "trial_hard_cap_seconds": 900,
+    "original_w3_timing_on_one_cpu_retained": true
+  }
+}
