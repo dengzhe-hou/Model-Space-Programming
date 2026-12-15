@@ -8,6 +8,7 @@
 <p align="center"><a href="../README.md">English</a> · <a href="README_zh.md">简体中文</a> · <a href="README_zh-Hant.md">繁體中文</a> · <a href="README_ja.md">日本語</a> · <a href="README_ko.md">한국어</a> · <a href="README_th.md">ภาษาไทย</a> · <b>Türkçe</b></p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.20369"><img alt="arXiv 2612.20369" src="badges/arxiv.svg"></a>
   <a href="https://huggingface.co/datasets/dengzhe-hou/Model-Space-Programming"><img alt="Hugging Face" src="badges/hugging-face.svg"></a>
   <a href="https://github.com/dengzhe-hou/Model-Space-Programming"><img alt="GitHub" src="badges/github.svg"></a>
   <a href="https://dengzhe-hou.github.io/Model-Space-Programming/"><img alt="Website" src="badges/website.svg"></a>
@@ -25,7 +26,7 @@
 
 ## 🔥 Haberler
 
-- **2026-12** MSP-Bench v1 verileri, deney kodu ve proje sitesi yayımlandı.
+- **2026-12** MSP-Bench v1 verileri, deney kodu ve proje sitesi yayımlandı. ([arXiv:2612.20369](https://arxiv.org/abs/2612.20369))
 
 ## Deney sonuçları
 

@@ -8,6 +8,7 @@
 <p align="center"><b>English</b> · <a href="assets/README_zh.md">简体中文</a> · <a href="assets/README_zh-Hant.md">繁體中文</a> · <a href="assets/README_ja.md">日本語</a> · <a href="assets/README_ko.md">한국어</a> · <a href="assets/README_th.md">ภาษาไทย</a> · <a href="assets/README_tr.md">Türkçe</a></p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.20369"><img alt="arXiv 2612.20369" src="assets/badges/arxiv.svg"></a>
   <a href="https://huggingface.co/datasets/dengzhe-hou/Model-Space-Programming"><img alt="Hugging Face" src="assets/badges/hugging-face.svg"></a>
   <a href="https://github.com/dengzhe-hou/Model-Space-Programming"><img alt="GitHub" src="assets/badges/github.svg"></a>
   <a href="https://dengzhe-hou.github.io/Model-Space-Programming/"><img alt="Website" src="assets/badges/website.svg"></a>
@@ -25,7 +26,7 @@ This repository contains the code and [per-run scores](scores/per_run.csv) for *
 
 ## 🔥 News
 
-- **2026-12** We released the research code, the [MSP-Bench v1 data](https://huggingface.co/datasets/dengzhe-hou/Model-Space-Programming) and the [project page](https://dengzhe-hou.github.io/Model-Space-Programming/).
+- **2026-12** Preprint released on [arXiv (2612.20369)](https://arxiv.org/abs/2612.20369) alongside the research code, the [MSP-Bench v1 data](https://huggingface.co/datasets/dengzhe-hou/Model-Space-Programming), and the [project page](https://dengzhe-hou.github.io/Model-Space-Programming/).
 
 ## MSP-Bench
 
@@ -135,6 +136,7 @@ STATUS.md                what runs outside the original lab environment
 
 ## Links
 
+- [Paper on arXiv (2612.20369)](https://arxiv.org/abs/2612.20369) ([PDF](https://arxiv.org/pdf/2612.20369))
 - [Project page](https://dengzhe-hou.github.io/Model-Space-Programming/)
 - [MSP-Bench on Hugging Face](https://huggingface.co/datasets/dengzhe-hou/Model-Space-Programming)
 - [Per-run scores](scores/per_run.csv)
@@ -147,10 +149,18 @@ The code in this repository is released under the [MIT License](LICENSE). The MS
 
 ## Citation
 
+See also [`CITATION.bib`](CITATION.bib).
+
 ```bibtex
-@misc{msp2026,
-  title   = {MSP: From Weight-Space Programming to Model-Space Programming
-             for Zero-Gradient Repair of Foundation Models},
-  year    = {2026}
+@article{hou2026msp,
+  title         = {{MSP}: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models},
+  author        = {Hou, Dengzhe and Yamada, Kazunori D.},
+  journal       = {arXiv preprint arXiv:2612.20369},
+  year          = {2026},
+  eprint        = {2612.20369},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  doi           = {10.48550/arXiv.2612.20369},
+  url           = {https://arxiv.org/abs/2612.20369}
 }
 ```

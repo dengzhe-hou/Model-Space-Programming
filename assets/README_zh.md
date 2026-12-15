@@ -8,6 +8,7 @@
 <p align="center"><a href="../README.md">English</a> · <b>简体中文</b> · <a href="README_zh-Hant.md">繁體中文</a> · <a href="README_ja.md">日本語</a> · <a href="README_ko.md">한국어</a> · <a href="README_th.md">ภาษาไทย</a> · <a href="README_tr.md">Türkçe</a></p>
 
 <p align="center">
+  <a href="https://arxiv.org/abs/2612.20369"><img alt="arXiv 2612.20369" src="badges/arxiv.svg"></a>
   <a href="https://huggingface.co/datasets/dengzhe-hou/Model-Space-Programming"><img alt="Hugging Face" src="badges/hugging-face.svg"></a>
   <a href="https://github.com/dengzhe-hou/Model-Space-Programming"><img alt="GitHub" src="badges/github.svg"></a>
   <a href="https://dengzhe-hou.github.io/Model-Space-Programming/"><img alt="Website" src="badges/website.svg"></a>
@@ -25,7 +26,7 @@
 
 ## 🔥 动态
 
-- **2026-12** 发布 MSP-Bench v1 数据、实验代码和项目主页。
+- **2026-12** 预印本上线 [arXiv（2612.20369）](https://arxiv.org/abs/2612.20369)，同步发布 MSP-Bench v1 数据、实验代码和项目主页。
 
 ## 实验结果
 

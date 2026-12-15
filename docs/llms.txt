@@ -4,9 +4,18 @@
 
 ## Links
 
+- [Paper (arXiv:2612.20369)](https://arxiv.org/abs/2612.20369)
+- [PDF](https://arxiv.org/pdf/2612.20369)
+- [DOI (10.48550/arXiv.2612.20369)](https://doi.org/10.48550/arXiv.2612.20369)
 - [Project page](https://dengzhe-hou.github.io/Model-Space-Programming/)
 - [Code](https://github.com/dengzhe-hou/Model-Space-Programming)
 - [MSP-Bench data](https://huggingface.co/datasets/dengzhe-hou/Model-Space-Programming)
+
+## Citation
+
+- Title: MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models
+- Authors: Dengzhe Hou, Kazunori D. Yamada (Tohoku University)
+- Date: 2026-12-13 (arXiv:2612.20369, cs.LG / cs.NE)
 
 ## Key facts
 
