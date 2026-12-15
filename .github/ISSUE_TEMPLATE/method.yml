@@ -1,0 +1,25 @@
+name: Suggest a repair method
+description: Propose a new editing strategy, baseline, or repair paradigm.
+title: "[Method] "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: How does the method work?
+      description: Explain what changes in the model and how this differs from existing approaches. Link a paper or implementation if available.
+    validations:
+      required: true
+  - type: textarea
+    id: comparison
+    attributes:
+      label: Which tasks and controls would test it?
+      description: Name a failure case, the comparison method, and the behavior that should stay unchanged.
+    validations:
+      required: true
+  - type: textarea
+    id: requirements
+    attributes:
+      label: What does the method need?
+      description: Describe calibration data, forward passes, runtime, and whether it uses gradients or outside resources.
+    validations:
+      required: true

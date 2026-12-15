@@ -1,0 +1,6 @@
+{
+  "id": "astra-clean-example",
+  "method": "GPT-6.2 Astra",
+  "source": "https://github.com/dengzhe-hou/Model-Space-Programming/blob/main/scores/per_run.csv",
+  "notes": "Example only. This reuses the paper's three clean runs per task. Do not submit this file."
+}

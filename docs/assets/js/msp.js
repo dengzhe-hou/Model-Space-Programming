@@ -104,4 +104,50 @@
   $('#reset').onclick=()=>inspect('B-G03','astra_clean',1);
   $$('.example').forEach(el=>el.onclick=()=>inspect(el.dataset.case,'astra_clean',1));
   inspect('B-G03','astra_clean',1);
+
+  const community = $('#community-data');
+  async function showCommunity() {
+    const response = await fetch('community.json');
+    if (!response.ok) throw new Error('Community index HTTP ' + response.status);
+    const {entries} = await response.json();
+    if (!entries.length) {
+      community.textContent = tr('No community submissions yet. The sample uses published runs and is excluded here.',
+        '暂无社区提交。示例使用论文原始成绩，不列入社区结果。');
+      return;
+    }
+    const wrap = document.createElement('div');
+    wrap.className = 'scroll';
+    wrap.tabIndex = 0;
+    const table = document.createElement('table');
+    const header = table.createTHead().insertRow();
+    for (const label of [tr('Method / source','方法及来源'),tr('Runs per task','每题轮次'),
+      tr('B repair','B 修复'),tr('A repair','A 修复'),tr('50/50 mean','两轨等权'),
+      tr('B abstention','B 拒答'),'A9','A10']) {
+      const th = document.createElement('th');
+      th.scope = 'col';
+      th.textContent = label;
+      header.append(th);
+    }
+    const body = table.createTBody();
+    const count = x => x.passed + '/' + x.expected;
+    for (const entry of entries) {
+      const row = body.insertRow();
+      const link = document.createElement('a');
+      link.href = entry.source;
+      link.textContent = entry.method;
+      row.insertCell().append(link);
+      const s = entry.scores;
+      for (const value of [entry.repeats, count(s.B_repairable), count(s.A_repairable),
+        (100*s.equal_track_50_50_repairable).toFixed(1)+'%', count(s.B_refusal_det), count(s.A9), count(s.A10)]) {
+        row.insertCell().textContent = value;
+      }
+    }
+    wrap.append(table);
+    community.replaceChildren(wrap);
+  }
+  showCommunity().catch(error => {
+    console.error(error);
+    community.textContent = tr('Could not load the results. Check the JSON link above.',
+      '暂时无法加载成绩，请查看上方 JSON 链接。');
+  });
 })();

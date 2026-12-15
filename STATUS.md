@@ -6,6 +6,8 @@ The code was cleaned for publication. Lab paths, user names, node names, job ids
 
 ## What is included
 
+- [Per-run scores](scores/per_run.csv) are included. The [community tools](CONTRIBUTING.md) run a small example locally and recount submissions from per-run outcomes. They do not rerun the original lab experiments.
+
 - `msp_bench/check` holds the two-stage cold check. `cold_runs.py` builds the generation and evaluation stages, and `cold_worker.py` runs each stage in a fresh sandboxed process. `audit_zero_grad.py` and `phase_a_state_audit.py` implement the zero-gradient and model-state checks. `nullspace_solver.py` and `probe_tools.py` are the tools that candidate patches may import, and `solver_writes.py` records the solver's writes. `runtime_limits.py` checks the Slurm cgroup limits. `apptainer_isolation.py` and `lab_bwrap.py` build the Apptainer and bubblewrap sandboxes. `mdx_isolation.py` and `mdx_limits.py` form a bubblewrap path with systemd cgroup limits that needs no Slurm. `settings.py` reads `msp_bench/config.example.yaml`.
 - `msp_bench/scoring` holds the Track B case scoring (`phase_a_scoring.py`), the independent rescoring (`independent_scoring.py`), the formal acceptance replay (`accept_submission.py`), the score policy for fixed baselines (`baseline_score_policy.py`) and the B-G03 feature-centered R² metric (`centered_r2.py`).
 - `msp_bench/aggregate` holds the Tier 1 recount (`recount_tier1.py`) and the mapping from the recount to the numbers printed in the paper (`assemble_paper_receipt.py`).
@@ -87,9 +89,8 @@ The archived code still imports modules by their lab names and reads files at la
 9. The native FWSP fragments `a1.py`, `a3.py` and `a6.py` in `baselines/fwsp/native` have no imports of their own because they ran appended to `protected_ridge.py`.
 10. `deterministic_invalid_policy.py` reads the agent session files `session.json` and `api.txt` by name at runtime. The weight-first suites name `api.txt`, `session.json` and the transport folder in copy and folder-creation calls. None of these files are included.
 11. Some text is not in English. This covers `public_task_description` in the actor templates, `calibration_fields.txt`, the Track A READMEs, three literals in the Track A code, the two reason strings in `baseline_score_policy.py` and the method note prompt in `run_b1_formal.py`, which also mentions a closed transport.
-12. `scores/per_run.csv` is not included yet, so the aggregate scripts have no input in this repository.
-13. The archived code and receipts use older internal names. ModelSpaceBench is the earlier name of MSP-Bench, and the `modelsplice` arms are the weight-first control in `controls/weight_first`.
-14. These dependencies are referenced but not included.
+12. The archived code and receipts use older internal names. ModelSpaceBench is the earlier name of MSP-Bench, and the `modelsplice` arms are the weight-first control in `controls/weight_first`.
+13. These dependencies are referenced but not included.
     - Lab modules `evidence_gate`, `diagnostics_tier1`, `tier1_main_table`, `harness.phase_a_paired`, `prepare_cold_development` and the `src` package used by `tasks/track_b/builders/backbones.py` and `legacy_cold.py`.
     - The lab copies of `audit_zero_grad.py` and `nullspace_solver.py` in that `src` package, which differ from the copies in `msp_bench/check`.
     - `calibration_score.py`, `editor_calibration_score.py`, `msp_wave0_b4_blind.py` and the runtime folder that the configs name.

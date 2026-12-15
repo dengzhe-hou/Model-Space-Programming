@@ -67,6 +67,10 @@ hf download dengzhe-hou/Model-Space-Programming --repo-type dataset --local-dir 
 
 Track B test yanıtları artık herkese açık olduğundan aynı veri bölümleriyle kör değerlendirme yapılamaz. Önceden eğitilmiş omurga modellerini veri kümesindeki `manifest.json` dosyasında belirtilen kaynaklardan ve belirtilen sürümlerde ayrıca indirin. Track A için yalnızca [veri hazırlama betikleri](../tasks/track_a) sunulur. Verileri özgün kaynaklarından almanız gerekir.
 
+## Topluluk
+
+[Katkı rehberi ve sonuç gönderimi](../CONTRIBUTING.md) · [Görev şablonu](../community/task_template/) · [Hata bildir](https://github.com/dengzhe-hou/Model-Space-Programming/issues/new?template=correction.yml) · [Yöntem öner](https://github.com/dengzhe-hou/Model-Space-Programming/issues/new?template=method.yml) · [Görev öner](https://github.com/dengzhe-hou/Model-Space-Programming/issues/new?template=task.yml) · [Topluluk sonuçları](https://dengzhe-hou.github.io/Model-Space-Programming/#community)
+
 ## Lisans
 
 Kod [MIT](../LICENSE), MSP-Bench verileri ise [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) lisansıyla yayımlanmıştır. [Üçüncü taraf içerikleri](../THIRD_PARTY.md) özgün lisanslarına tabidir.

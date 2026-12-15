@@ -40,7 +40,7 @@
 </head><body id="home">
 <nav><div class="wrap">
 <a class="brand" href="#home"><img alt="" src="assets/img/msp.svg"> MSP</a>
-<div class="middle"><a href="#runs" class=""><span  data-zh="逐场记录">Runs</span></a><a href="#cases" class=""><span  data-zh="案例">Cases</span></a><a href="#results" class=""><span  data-zh="结果">Results</span></a><a href="#start" class=""><span  data-zh="快速上手">Quick Start</span></a><a href="#how" class=""><span  data-zh="原理">How It Works</span></a><a href="#paper" class=""><span  data-zh="论文">Paper</span></a></div>
+<div class="middle"><a href="#runs" class=""><span  data-zh="逐场记录">Runs</span></a><a href="#cases" class=""><span  data-zh="案例">Cases</span></a><a href="#results" class=""><span  data-zh="结果">Results</span></a><a href="#start" class=""><span  data-zh="快速上手">Quick Start</span></a><a href="#how" class=""><span  data-zh="原理">How It Works</span></a><a href="#community"><span data-zh="社区">Community</span></a><a href="#paper" class=""><span  data-zh="论文">Paper</span></a></div>
 <div class="end"><a href="https://arxiv.org/abs/2612.20369">arXiv</a><a href="https://github.com/dengzhe-hou/Model-Space-Programming">GitHub</a><a class="hf" href="https://huggingface.co/datasets/dengzhe-hou/Model-Space-Programming">Hugging Face</a><a href="https://github.com/dengzhe-hou/Model-Space-Programming/blob/main/scores/per_run.csv" class="solid"><span  data-zh="分数">Scores</span></a><a id="language" href="?lang=zh">中文</a></div></div></nav>
 <main class="wrap">
 <section class="banner"><img class="logo" src="assets/img/msp.svg" alt=""><div>
@@ -98,6 +98,27 @@ python msp_bench/aggregate/assemble_paper_receipt.py</pre></div></article>
 hf download dengzhe-hou/Model-Space-Programming --repo-type dataset --local-dir msp_bench_data</pre></div></article>
 <p  data-zh="完整冷评测仍依赖原实验环境，包括 Linux、GPU 和进程隔离。">Full cold checks still depend on the original lab setup, including Linux, GPU access and process isolation.</p>
 <div class="actions"><a href="https://github.com/dengzhe-hou/Model-Space-Programming/blob/main/STATUS.md" class="btn"><span  data-zh="运行条件">Read STATUS.md</span></a><a href="https://github.com/dengzhe-hou/Model-Space-Programming/tree/main/tasks/track_a" class="btn"><span  data-zh="Track A 脚本">Track A scripts</span></a></div></section>
+<section class="block" id="community" aria-labelledby="community-title">
+  <h2 id="community-title" data-zh="社区贡献">Community</h2>
+  <article class="win">
+    <header><span>community / results</span><a class="index-link" href="community.json">JSON</a></header>
+    <div class="inner">
+      <h3 data-zh="提交复现结果">Share a reproduction</h3>
+      <p data-zh="提交全部 23 题的逐次结果。这里按提交编号列出贡献者自报的数据，修复与拒答分开计算。论文原表保持不变。">Submit per-run outcomes for all 23 tasks. We display self-reported results in submission ID order, with repair and abstention scored separately. The published table stays unchanged.</p>
+      <div id="community-data" aria-live="polite"></div>
+      <div class="actions">
+        <a class="btn accent" href="https://github.com/dengzhe-hou/Model-Space-Programming/blob/main/CONTRIBUTING.md#submit-your-results" data-zh="提交成绩">Submit results</a>
+        <a class="btn" href="https://github.com/dengzhe-hou/Model-Space-Programming/tree/main/community/task_template" data-zh="运行示例任务">Try a sample task</a>
+        <a class="btn" href="https://github.com/dengzhe-hou/Model-Space-Programming/blob/main/CONTRIBUTING.md" data-zh="贡献指南">Contribution guide</a>
+      </div>
+    </div>
+  </article>
+  <div class="community-links">
+    <a href="https://github.com/dengzhe-hou/Model-Space-Programming/issues/new?template=correction.yml" data-zh="报告错误">Report a correction</a>
+    <a href="https://github.com/dengzhe-hou/Model-Space-Programming/issues/new?template=method.yml" data-zh="建议新方法">Suggest a method</a>
+    <a href="https://github.com/dengzhe-hou/Model-Space-Programming/issues/new?template=task.yml" data-zh="提出新任务">Propose a task</a>
+  </div>
+</section>
 <section class="block" id="paper"><h2  data-zh="论文">Paper</h2>
 <article class="win "><header><span>abstract.txt</span></header><div class="inner"><h3>MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models</h3><p lang="en">Foundation models often fail on domain invariants such as molecular chirality, and fine-tuning on scarce data risks forgetting. We introduce Model-Space Programming (MSP), a zero-gradient repair paradigm that extends Weight-Space Programming so that a single patch can jointly modify a model's weights and architecture, or abstain when evidence is insufficient. On MSP-Bench v1, a 23-task benchmark, fixed-architecture baselines solved none of the 11 architecture and joint tasks, while coding agents passed up to 28 of 33 runs. In case studies, agents' architecture edits lifted Uni-Mol chirality AUROC from chance to above 0.87 and recovered overlapping cells in Cellpose-SAM, where fixed-architecture baselines failed. These results show that a model's input representation and output space bound what weight editing can repair. MSP makes the architecture an editable target for zero-gradient repair, and MSP-Bench offers a common protocol to test when joint edits are needed and whether they preserve normal behavior.</p><div class="actions"><a href="https://arxiv.org/abs/2612.20369" class="btn accent">arXiv:2612.20369</a><a href="https://arxiv.org/pdf/2612.20369" class="btn">PDF</a><a href="https://github.com/dengzhe-hou/Model-Space-Programming/blob/main/CITATION.bib" class="btn">CITATION.bib</a></div></div></article>
 <article class="win terminal"><header><span>citation.bib</span><button data-copy="bibtext" data-zh="复制">Copy</button></header><div class="inner"><pre id="bibtext">@article{hou2026msp,

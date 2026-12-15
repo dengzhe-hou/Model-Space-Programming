@@ -1,0 +1,29 @@
+name: Propose a benchmark task
+description: Describe a new failure case and a way to test repairs.
+title: "[Task] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        See the [task template](https://github.com/dengzhe-hou/Model-Space-Programming/tree/main/community/task_template) before opening a pull request. Keep private data and held-out answers out of the issue.
+  - type: textarea
+    id: failure
+    attributes:
+      label: What fails and why?
+      description: Name the checkpoint, give a reproducible example, and say whether the failure occurs naturally or was introduced.
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: What can the editor see?
+      description: Link the data and model licenses. Describe the calibration and held-out splits and how you prevent leakage.
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: How should a patch be judged?
+      description: Describe the target and retention checks, a reference patch, and a negative control. Explain how you would catch shortcuts.
+    validations:
+      required: true

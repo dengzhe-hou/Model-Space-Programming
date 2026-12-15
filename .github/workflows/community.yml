@@ -1,0 +1,32 @@
+name: Check community contributions
+
+on:
+  pull_request:
+    paths:
+      - 'community/**'
+      - 'docs/community.json'
+      - '.github/workflows/community.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'community/**'
+      - 'docs/community.json'
+      - '.github/workflows/community.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check the packaged results against every submitted run
+        run: python3 community/results.py build --check
+      - name: Test the calculator and the example task
+        run: |
+          python3 -m unittest discover -s community -p test_results.py
+          python3 -m unittest discover -s community/task_template
+          python3 community/task_template/example.py

@@ -67,6 +67,10 @@ hf download dengzhe-hou/Model-Space-Programming --repo-type dataset --local-dir 
 
 Track B の正解は公開済みのため、同じ分割ではブラインド評価ができません。事前学習済みのバックボーンは、データセット内の `manifest.json` に記載の入手先とバージョンを確認して別途取得してください。Track A は[データ準備用のスクリプト](../tasks/track_a)のみを提供します。元データは各配布元から取得してください。
 
+## コミュニティ
+
+[貢献ガイドと結果の提出](../CONTRIBUTING.md) · [タスクのひな形](../community/task_template/) · [誤りを報告](https://github.com/dengzhe-hou/Model-Space-Programming/issues/new?template=correction.yml) · [手法を提案](https://github.com/dengzhe-hou/Model-Space-Programming/issues/new?template=method.yml) · [タスクを提案](https://github.com/dengzhe-hou/Model-Space-Programming/issues/new?template=task.yml) · [コミュニティの結果](https://dengzhe-hou.github.io/Model-Space-Programming/#community)
+
 ## ライセンス
 
 コードには [MIT](../LICENSE)、MSP-Bench のデータには [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) を適用します。[第三者の著作物](../THIRD_PARTY.md)には元のライセンスが適用されます。

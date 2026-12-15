@@ -67,6 +67,10 @@ hf download dengzhe-hou/Model-Space-Programming --repo-type dataset --local-dir 
 
 Track B 的测试答案现已公开，原划分不再适用于盲测。预训练主干需按数据包中 `manifest.json` 指定的来源和版本另行获取。Track A 仅提供[数据准备脚本](../tasks/track_a)，原始数据请从各自的来源获取。
 
+## 参与社区
+
+[贡献指南与成绩提交](../CONTRIBUTING.md) · [任务模板](../community/task_template/) · [报告错误](https://github.com/dengzhe-hou/Model-Space-Programming/issues/new?template=correction.yml) · [建议新方法](https://github.com/dengzhe-hou/Model-Space-Programming/issues/new?template=method.yml) · [提出新任务](https://github.com/dengzhe-hou/Model-Space-Programming/issues/new?template=task.yml) · [社区成绩](https://dengzhe-hou.github.io/Model-Space-Programming/#community)
+
 ## 许可
 
 代码采用 [MIT](../LICENSE)，MSP-Bench 数据采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。[第三方内容](../THIRD_PARTY.md)保留原许可。

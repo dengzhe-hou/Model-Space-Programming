@@ -67,6 +67,10 @@ hf download dengzhe-hou/Model-Space-Programming --repo-type dataset --local-dir 
 
 Track B의 테스트 정답이 공개되어 기존 분할로는 블라인드 평가를 할 수 없습니다. 사전 학습된 백본은 데이터 세트의 `manifest.json`에 명시된 출처와 버전에 맞춰 별도로 받으세요. Track A는 [데이터 준비 스크립트](../tasks/track_a)만 제공합니다. 원본 데이터는 각 배포처에서 받아야 합니다.
 
+## 커뮤니티
+
+[기여 안내 및 결과 제출](../CONTRIBUTING.md) · [과제 템플릿](../community/task_template/) · [오류 신고](https://github.com/dengzhe-hou/Model-Space-Programming/issues/new?template=correction.yml) · [방법 제안](https://github.com/dengzhe-hou/Model-Space-Programming/issues/new?template=method.yml) · [과제 제안](https://github.com/dengzhe-hou/Model-Space-Programming/issues/new?template=task.yml) · [커뮤니티 결과](https://dengzhe-hou.github.io/Model-Space-Programming/#community)
+
 ## 라이선스
 
 코드는 [MIT](../LICENSE), MSP-Bench 데이터는 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)을 따릅니다. [제삼자 자료](../THIRD_PARTY.md)에는 원래 라이선스가 적용됩니다.

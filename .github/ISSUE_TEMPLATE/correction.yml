@@ -1,0 +1,23 @@
+name: Report a correction
+description: Flag a discrepancy in a task, score, script, figure, or document.
+title: "[Correction] "
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Where did you find the issue?
+      placeholder: Task ID, file and line, figure panel, or page URL
+    validations:
+      required: true
+  - type: textarea
+    id: discrepancy
+    attributes:
+      label: What did you see and what should change?
+      description: Give the current value or behavior and the evidence for the correction.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can we reproduce it?
+      description: Include a revision, minimal command, and relevant output if applicable. Remove credentials, personal paths, and private data.

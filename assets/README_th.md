@@ -67,6 +67,10 @@ hf download dengzhe-hou/Model-Space-Programming --repo-type dataset --local-dir 
 
 เนื่องจากคำตอบของชุดทดสอบ Track B เปิดเผยต่อสาธารณะแล้ว จึงไม่สามารถใช้การแบ่งข้อมูลเดิมเพื่อประเมินแบบปกปิดคำตอบได้อีก โปรดดาวน์โหลดโมเดลแกนหลักที่ผ่านการฝึกมาแล้วแยกต่างหากตามแหล่งที่มาและเวอร์ชันที่ระบุใน `manifest.json` ของชุดข้อมูล สำหรับ Track A เราให้เฉพาะ[สคริปต์เตรียมข้อมูล](../tasks/track_a) โดยต้องดาวน์โหลดข้อมูลจากแหล่งต้นทางแต่ละแห่ง
 
+## ชุมชน
+
+[คู่มือการมีส่วนร่วมและส่งผล](../CONTRIBUTING.md) · [แม่แบบงาน](../community/task_template/) · [แจ้งข้อผิดพลาด](https://github.com/dengzhe-hou/Model-Space-Programming/issues/new?template=correction.yml) · [เสนอวิธีใหม่](https://github.com/dengzhe-hou/Model-Space-Programming/issues/new?template=method.yml) · [เสนองานใหม่](https://github.com/dengzhe-hou/Model-Space-Programming/issues/new?template=task.yml) · [ผลจากชุมชน](https://dengzhe-hou.github.io/Model-Space-Programming/#community)
+
 ## สัญญาอนุญาต
 
 โค้ดอยู่ภายใต้สัญญาอนุญาต [MIT](../LICENSE) และข้อมูล MSP-Bench อยู่ภายใต้ [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ส่วน[เนื้อหาของบุคคลที่สาม](../THIRD_PARTY.md) ยังคงใช้สัญญาอนุญาตเดิม
