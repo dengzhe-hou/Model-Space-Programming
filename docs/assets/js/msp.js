@@ -14,6 +14,20 @@
     target.searchParams.set('lang', zh ? 'en' : 'zh');
     location.href = target.href;
   };
+  const more = $('.nav-more');
+  document.addEventListener('click', event => {
+    if (!more.contains(event.target) || event.target.closest('a')) more.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && more.open) {
+      more.open = false;
+      more.querySelector('summary').focus();
+    }
+  });
+  document.addEventListener('focusin', event => {
+    if (!more.contains(event.target)) more.open = false;
+  });
+
   function showFigure() {
     const match = /^#fig([1-5])$/.exec(location.hash);
     const n = match ? match[1] : '1';
